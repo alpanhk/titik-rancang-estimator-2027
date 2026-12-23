@@ -1,0 +1,35 @@
+/* A4 · Antarmuka HSD universal (panel Database) — awalan .uni-, memakai token globals.css. */
+
+/* Identitas: kode universal dan ID lama selalu dua label terpisah. */
+.uni-tag { display: inline-flex; align-items: baseline; gap: 5px; flex-wrap: wrap; max-width: 100%; font-size: 11px; line-height: 1.35; color: var(--muted); }
+.uni-tag .uni-code { color: #3a5a86; font-weight: 700; font-variant-numeric: tabular-nums; }
+.uni-tag .uni-ctx { color: var(--muted); }
+.uni-tag .uni-legacy { color: var(--muted); border-left: 1px solid var(--line2); padding-left: 5px; font-variant-numeric: tabular-nums; }
+.uni-tag.uni-unmapped { color: var(--warn); }
+.uni-tag.uni-unmapped .uni-unmapped-label { font-style: italic; }
+.uni-inline { margin-top: 1px; }
+td.code .uni-tag { display: flex; margin-top: 2px; }
+
+/* Impor TR-HSD/1 */
+.uni-import { display: flex; flex-direction: column; gap: 8px; max-width: 980px; }
+.uni-import code { font-size: 11px; }
+.uni-file { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+.uni-file label.btn { display: inline-flex; align-items: center; gap: 5px; cursor: pointer; margin: 0; }
+.uni-file label.btn.disabled { opacity: .45; cursor: not-allowed; }
+.uni-file label.btn input[type="file"] { display: none; }
+.uni-textarea { display: flex; flex-direction: column; gap: 3px; }
+.uni-textarea textarea { width: 100%; resize: vertical; font-family: ui-monospace, Consolas, monospace; font-size: 11px; line-height: 1.45; padding: 6px 8px; border: 1px solid #b7c0cc; border-radius: 2px; background: #fff; color: inherit; }
+.uni-actions { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+.uni-preview { display: flex; flex-direction: column; gap: 6px; border: 1px solid var(--line); background: #fff; padding: 8px; }
+.uni-preview-head { display: flex; align-items: center; gap: 6px 10px; flex-wrap: wrap; padding-bottom: 4px; border-bottom: 1px solid var(--line2); }
+.uni-impact { display: flex; gap: 6px 16px; flex-wrap: wrap; padding: 5px 8px; border: 1px solid var(--line2); background: var(--panel2); font-variant-numeric: tabular-nums; }
+.uni-preview-tbl { margin: 0; }
+.uni-preview-tbl td, .uni-preview-tbl th { padding-top: 3px; padding-bottom: 3px; }
+.uni-confirm { display: flex; align-items: flex-start; gap: 6px; padding: 6px 8px; border: 1px solid var(--line2); background: var(--panel2); cursor: pointer; }
+.uni-confirm input { margin-top: 2px; }
+.uni-import .notice { display: flex; align-items: flex-start; gap: 6px; flex-wrap: wrap; }
+.uni-import .notice ul { margin: 2px 0 0 16px; padding: 0; }
+.uni-import .notice svg { flex: none; margin-top: 1px; }
+.warn-text { color: var(--warn); }
+.neg-text { color: #b42318; }
+@container (max-width: 560px) { .uni-impact { flex-direction: column; gap: 2px; } }

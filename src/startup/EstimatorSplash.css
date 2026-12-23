@@ -1,0 +1,388 @@
+/* Desktop coordinates correspond to the approved 1568 × 1003 PNG. */
+.estimator-splash {
+  position: relative;
+  isolation: isolate;
+  container-type: inline-size;
+  width: min(100vw, 156.331vh);
+  width: min(100vw, 156.331dvh);
+  aspect-ratio: 1568 / 1003;
+  overflow: hidden;
+  color: #181210;
+  font: 400 16px/1.2 "Segoe UI", Arial, sans-serif;
+  background: #fde6d7;
+  box-shadow: 0 12px 60px #4f29141f;
+}
+
+.estimator-splash *,
+.estimator-splash *::before {
+  box-sizing: border-box;
+}
+
+.estimator-splash :is(p, h1) {
+  margin: 0;
+}
+
+/* One unaltered, local image. The build embeds this asset in the HTML.
+   PLACEHOLDER identitas publik: gradasi di bawah menggantikan aset splash resmi
+   (assets/estimator-2027.png) yang hak distribusinya belum diverifikasi pemilik.
+   Jangan menganggapnya aset identitas disetujui; lihat docs/IDENTITAS-R8.md.
+   Gerbang scripts/identity/identity.mjs --release menolak placeholder di paket komersial. */
+.es-art,
+.es-model::before,
+.es-brand {
+  background-image: linear-gradient(110deg,#fff3ed,#edb595);
+  background-repeat: no-repeat;
+}
+
+.es-art {
+  position: absolute;
+  inset: 0;
+  background-size: 100% 100%;
+}
+
+.es-heading,
+.es-copyright,
+.es-brand span {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+.es-model {
+  display: none;
+}
+
+.es-caption,
+.es-system {
+  position: absolute;
+  display: flex;
+  align-items: center;
+  white-space: nowrap;
+}
+
+.es-caption {
+  left: 2.68%;
+  top: 87.18%;
+  width: 31%;
+  height: 4.18%;
+  padding-left: .51cqw;
+  --backdrop: linear-gradient(105deg, #fde7da, #fce5d7 45%, #fbddcc);
+  font-size: 1.764cqw;
+  letter-spacing: -.025em;
+}
+
+.es-system {
+  right: 2.68%;
+  top: 88.43%;
+  width: 33%;
+  height: 3.10%;
+  padding-right: .6cqw;
+  --backdrop: linear-gradient(90deg, transparent, #fae1cf 39%, #fbe0ce 64%, #fadecc);
+  font-size: 1.32cqw;
+  letter-spacing: -.022em;
+  justify-content: flex-end;
+  gap: 1em;
+}
+
+/* Feather just the status slots, leaving the printed copyright untouched. */
+.es-caption,
+.es-system {
+  isolation: isolate;
+}
+
+.es-caption::before,
+.es-system::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  inset: 0;
+  background: var(--backdrop);
+  mask-image: linear-gradient(transparent, black 12%, black 90%, transparent);
+}
+
+/* Leave the initial lettering visible in the artwork and available to screen readers. */
+.es-footer [data-original="true"] {
+  opacity: 0;
+}
+
+.es-caption span,
+.es-system span {
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.es-track {
+  position: absolute;
+  left: 3.25255%;
+  top: 92.946%;
+  width: 26.785714%;
+  height: .648%;
+  overflow: hidden;
+  border-radius: 99px;
+  background: #dfbfac;
+  box-shadow: 0 0 0 max(1.5px, .18cqw) #fde4d4;
+}
+
+.es-fill {
+  width: 100%;
+  height: 100%;
+  border-radius: inherit;
+  background: #fc5706;
+  transform-origin: left;
+  transition: transform 90ms linear;
+}
+
+.es-track:not([aria-valuenow]) .es-fill {
+  animation: es-sweep 1.9s ease-in-out infinite;
+}
+
+@keyframes es-sweep {
+  0% { transform: translateX(-32%) scaleX(.32); }
+  50% { transform: translateX(25%) scaleX(.5); }
+  100% { transform: translateX(100%) scaleX(.25); }
+}
+
+.es-system button {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  gap: .25em;
+  border: 0;
+  padding: 0;
+  color: #923500;
+  background: transparent;
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.es-system button::before {
+  content: "";
+  position: absolute;
+  inset: -.55em -.25em;
+}
+
+.es-system button:hover {
+  color: #662300;
+  text-decoration: underline;
+}
+
+.es-system button:focus-visible {
+  outline: 2px solid #973c0e;
+  outline-offset: 2px;
+}
+
+.es-system svg {
+  width: 1em;
+  height: 1em;
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: 1.7;
+}
+
+@media (max-aspect-ratio: 1/1), (max-width: 720px), (max-height: 448px) {
+  .es-footer [data-original="true"] {
+    opacity: 1;
+  }
+
+  .es-caption,
+  .es-track,
+  .es-system {
+    position: static;
+    width: 100%;
+    height: auto;
+    padding: 0;
+  }
+
+  .es-caption::before,
+  .es-system::before {
+    content: none;
+  }
+}
+
+/* On short landscape windows a scaled printed footer would be too small. */
+@media (aspect-ratio > 5/4) and ((max-height: 448px) or (max-width: 720px)) {
+  .estimator-splash {
+    width: min(100vw, calc((100dvh - 64px) * 1.81));
+    aspect-ratio: auto;
+    background: linear-gradient(100deg, #fde7d9, #f9ddcb);
+  }
+
+  .es-art {
+    bottom: auto;
+    aspect-ratio: 1568 / 1003;
+    mask-image: linear-gradient(black 81%, transparent 87%);
+  }
+
+  .es-footer {
+    position: relative;
+    display: grid;
+    grid-template-columns: 40% 57%;
+    grid-template-rows: 25px 1fr;
+    gap: 0 3%;
+    margin-top: 55%;
+    padding: 0 3.25% 5px;
+    height: 64px;
+  }
+
+  .es-caption {
+    font-size: clamp(11px, 2.52cqw, 14px);
+  }
+
+  .es-track {
+    grid-row: 2;
+    margin-top: 6px;
+    height: 3px;
+    box-shadow: none;
+  }
+
+  .es-system {
+    gap: .7em;
+    font-size: clamp(10px, 2.16cqw, 12px);
+  }
+
+  .es-copyright {
+    position: static;
+    width: auto;
+    height: auto;
+    clip-path: none;
+    white-space: normal;
+    font-size: clamp(9px, 1.89cqw, 11px);
+    line-height: 1.3;
+    text-align: right;
+    text-wrap: balance;
+  }
+}
+
+/* Portrait mode reuses the exact logo and architectural model at readable sizes. */
+@media (max-aspect-ratio: 1/1), (max-width: 720px) and (max-aspect-ratio: 5/4) {
+  .estimator-splash {
+    --gutter: clamp(20px, 6vw, 56px);
+    width: 100%;
+    aspect-ratio: auto;
+    min-height: 100vh;
+    min-height: 100dvh;
+    display: grid;
+    grid-template-rows: auto 1fr auto;
+    background: linear-gradient(140deg, #feebdf, #fbe0cd 60%, #fce3d2);
+    box-shadow: none;
+  }
+
+  .es-art {
+    display: none;
+  }
+
+  .es-heading,
+  .es-copyright {
+    position: relative;
+    width: auto;
+    height: auto;
+    clip-path: none;
+    white-space: normal;
+  }
+
+  .es-heading {
+    padding: max(3.8svh, env(safe-area-inset-top)) var(--gutter) 0;
+    font-family: Arial, sans-serif;
+    color: #251816;
+  }
+
+  .es-brand {
+    width: clamp(96px, min(33vw, 16svh), 178px);
+    aspect-ratio: 228 / 110;
+    background-size: 687.72% auto;
+    background-position: 3% 4.15%;
+    filter: grayscale(1) contrast(1.5);
+    mix-blend-mode: multiply;
+    margin-bottom: clamp(14px, 4.9svh, 58px);
+    margin-left: -.2em;
+  }
+
+  .es-heading h1 {
+    font-size: clamp(44px, min(18cqw, 9.4svh), 120px);
+    font-weight: 600;
+    line-height: 1;
+    letter-spacing: -.073em;
+    margin-left: -.05em;
+  }
+
+  .es-version,
+  .es-description {
+    text-transform: uppercase;
+    letter-spacing: -.025em;
+  }
+
+  .es-heading .es-version {
+    margin-top: .25em;
+    color: #cb4402;
+    font-size: clamp(17px, min(5.8cqw, 2.8svh), 32px);
+  }
+
+  .es-heading .es-description {
+    margin-top: .88em;
+    font-size: clamp(13px, min(4cqw, 2svh), 23px);
+    line-height: 1.18;
+  }
+
+  .es-model {
+    display: block;
+    position: relative;
+    container-type: size;
+    min-height: 110px;
+    margin: -.35svh 0 -1svh;
+  }
+
+  /* Keep the crop inside the model, clear of the printed title and footer. */
+  .es-model::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background-size: max(150cqw, 196cqh) auto;
+    background-position: 100% 35%;
+    mask-image: linear-gradient(transparent, black 16%, black 83%, transparent);
+  }
+
+  .es-footer {
+    padding: 1.5svh var(--gutter) max(3svh, env(safe-area-inset-bottom));
+  }
+
+  .es-caption {
+    font-size: clamp(16px, 4.6cqw, 24px);
+  }
+
+  .es-track {
+    margin: .86em 0 1.15em;
+    height: 5px;
+    box-shadow: none;
+  }
+
+  .es-system {
+    justify-content: space-between;
+    min-height: 1.6em;
+    font-size: clamp(13px, 3.5cqw, 17px);
+  }
+
+  .es-footer .es-copyright {
+    margin-top: .55em;
+    color: #59483e;
+    font-size: clamp(11px, 2.9cqw, 14px);
+    line-height: 1.4;
+    text-wrap: balance;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .es-fill {
+    transition: none;
+  }
+
+  .es-track:not([aria-valuenow]) .es-fill {
+    animation: none;
+    transform: scaleX(.45);
+  }
+}

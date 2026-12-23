@@ -1,0 +1,123 @@
+{
+  "schema": 1,
+  "judul": "Peta kebutuhan 11 arsip R2",
+  "basis": "app/next/tests/r2 pada Q10-KONTRAK; semua jalur arsip bersifat privat/di luar repo dan TIDAK dibuka oleh tes pemeta ini",
+  "prinsip": [
+    "Satu entri arsip = satu pohon bukti di bawah koordinasi/ yang dibaca atau ditulis suite R2.",
+    "Tanpa arsip: 'skip' berarti tes di-skip eksplisit MISSING_FIXTURE; 'gagal' berarti assert/readFileSync gagal jujur (bukan lulus); 'kondisional' berarti cabang dilewati secara eksplisit.",
+    "Tidak ada assertion R2 yang diubah oleh peta ini; peta hanya mencatat kebutuhan."
+  ],
+  "arsip": [
+    {
+      "id": "native",
+      "path": "koordinasi/native",
+      "jenis": "bukti native Windows (WebView2) + berkas PDF/XLSX/EXE fisik",
+      "konsumen": [
+        { "berkas": "p1-qa-native.test.ts", "kebutuhan": "bukti-paritas.json, berkas XLSX fisik di profilUji, shell.json (opsional)", "tanpaArsip": "gagal" },
+        { "berkas": "p2-qa-shell.test.ts", "kebutuhan": "p2-parity.json, shell.json, EXE + PDF/XLSX fisik yang dirujuk", "tanpaArsip": "skip" },
+        { "berkas": "qa-p04.test.ts", "kebutuhan": "p2-parity.json, shell.json, PDF/XLSX fisik yang dirujuk", "tanpaArsip": "skip" }
+      ]
+    },
+    {
+      "id": "private",
+      "path": "koordinasi/private",
+      "jenis": "berkas review privat R2",
+      "konsumen": [
+        { "berkas": "p2-qa-review.test.ts", "kebutuhan": "r2-review.json", "tanpaArsip": "gagal" }
+      ]
+    },
+    {
+      "id": "qa",
+      "path": "koordinasi/qa",
+      "jenis": "keluaran harness QA browser/panel (p1 & p2)",
+      "konsumen": [
+        { "berkas": "p1-qa-browser.test.ts", "kebutuhan": "p1/p1-browser.json (dibuat tools/qa/p1-browser.mjs)", "tanpaArsip": "gagal" },
+        { "berkas": "p1-qa-native.test.ts", "kebutuhan": "p1/p1-native.json (dibuat tools/qa/p1-native.mjs)", "tanpaArsip": "gagal" },
+        { "berkas": "p2-qa-dokumen60.test.ts", "kebutuhan": "p2/p2-dokumen60.json (dibuat tools/qa/p2-dokumen60.mjs)", "tanpaArsip": "gagal" },
+        { "berkas": "p2-qa-impor.test.ts", "kebutuhan": "p2/p2-impor.json (dibuat tools/qa/p2-impor.mjs)", "tanpaArsip": "gagal" },
+        { "berkas": "p2-qa-review.test.ts", "kebutuhan": "p2/review-agregat.json (ditulis dari agregat, bukan baris mentah)", "tanpaArsip": "gagal" }
+      ]
+    },
+    {
+      "id": "aktual",
+      "path": "koordinasi/aktual",
+      "jenis": "katalog aktual V1 (registry + paket SQLite + rekonsiliasi)",
+      "konsumen": [
+        { "berkas": "p2-aktual-3.test.ts", "kebutuhan": "Catalogs/registry.json, Catalogs/*.sqlite, rekonsiliasi.json", "tanpaArsip": "gagal" }
+      ]
+    },
+    {
+      "id": "aktual-v2",
+      "path": "koordinasi/aktual-v2",
+      "jenis": "kandidat katalog V2 (registry + paket + marker READY)",
+      "konsumen": [
+        { "berkas": "p2-validasi-3.test.ts", "kebutuhan": "Catalogs/registry.json, READY, rekonsiliasi.json", "tanpaArsip": "gagal" },
+        { "berkas": "p2-validasi-5.test.ts", "kebutuhan": "READY + Catalogs/registry.json (hanya cabang V3b bila READY ada)", "tanpaArsip": "kondisional" },
+        { "berkas": "p2-bukti3-5.test.ts", "kebutuhan": "Catalogs/registry.json (SHA beku 767fd9c8...)", "tanpaArsip": "gagal" }
+      ]
+    },
+    {
+      "id": "aktual-v3",
+      "path": "koordinasi/aktual-v3",
+      "jenis": "kandidat katalog V3 (registry + paket + marker READY)",
+      "konsumen": [
+        { "berkas": "p2-bukti3-3.test.ts", "kebutuhan": "Catalogs/registry.json, READY, rekonsiliasi.json, paket terdaftar", "tanpaArsip": "gagal" },
+        { "berkas": "p2-bukti3-5.test.ts", "kebutuhan": "READY + Catalogs/registry.json (hanya bila READY ada)", "tanpaArsip": "kondisional" }
+      ]
+    },
+    {
+      "id": "aktual-qa",
+      "path": "koordinasi/aktual-qa",
+      "jenis": "keluaran audit/validator aktual",
+      "konsumen": [
+        { "berkas": "p2-aktual-5.test.ts", "kebutuhan": "audit.json, tmp-clean/, tmp-dirty/ (dibuat lalu dibersihkan)", "tanpaArsip": "gagal" },
+        { "berkas": "p2-validasi-5.test.ts", "kebutuhan": "audit.json (dibuat tools/audit_actual/audit.py)", "tanpaArsip": "gagal" }
+      ]
+    },
+    {
+      "id": "bukti3-4",
+      "path": "koordinasi/bukti3-4",
+      "jenis": "bukti agregat native V2/V3",
+      "konsumen": [
+        { "berkas": "p2-bukti3-4.test.ts", "kebutuhan": "hasil-V2.json, hasil-V3.json", "tanpaArsip": "gagal" }
+      ]
+    },
+    {
+      "id": "bukti3-5",
+      "path": "koordinasi/bukti3-5",
+      "jenis": "keluaran verifier bukti multi-cacat",
+      "konsumen": [
+        { "berkas": "p2-bukti3-5.test.ts", "kebutuhan": "verify-v2.json, verify-v3.json, fixture-negatif/ (ditulis)", "tanpaArsip": "gagal" }
+      ]
+    },
+    {
+      "id": "validasi-4",
+      "path": "koordinasi/validasi-4",
+      "jenis": "bukti agregat validasi paket V1/V2",
+      "konsumen": [
+        { "berkas": "p2-validasi-4.test.ts", "kebutuhan": "hasil-V1.json, hasil-V2.json", "tanpaArsip": "gagal" }
+      ]
+    },
+    {
+      "id": "validasi-5",
+      "path": "koordinasi/validasi-5",
+      "jenis": "keluaran verifier validasi",
+      "konsumen": [
+        { "berkas": "p2-validasi-5.test.ts", "kebutuhan": "verify-v1.json, verify-v2.json (ditulis)", "tanpaArsip": "gagal" }
+      ]
+    }
+  ],
+  "bundelRc": {
+    "path": ["koordinasi/rc-bundle.ready", "koordinasi/rc-native/arsip/tr_studio-ea7ffa49.exe"],
+    "konsumen": [{ "berkas": "p2-qa-shell.test.ts", "tanpaArsip": "skip" }],
+    "catatan": "Bundel RC, bukan salah satu dari 11 arsip R2; hash EXE historis dibandingkan dengan p2-parity."
+  },
+  "prasyaratLokal": [
+    { "id": "node-modules", "path": "app/next/node_modules", "keterangan": "esbuild untuk runner R2; wajib." },
+    { "id": "browser", "path": "EDGE_PATH/EXEC_PATH", "keterangan": "Chromium/Edge untuk p1-qa-browser, p2-qa-dokumen60, p2-qa-impor, qa-e2e, dan tools native." },
+    { "id": "python", "path": "py", "keterangan": "PyMuPDF/openpyxl untuk p1-qa-native, p2-qa-shell, p2-qa-review, p2-aktual-5, p2-validasi-5, p2-bukti3-5." },
+    { "id": "tools-audit-actual", "path": "app/tools/audit_actual", "keterangan": "Tidak ada di checkout publik; dibutuhkan p2-aktual-5, p2-validasi-5, p2-bukti3-5." },
+    { "id": "dist-desktop", "path": "app/studio/dist-desktop", "keterangan": "Bundel frontend kanonis yang hash-nya diperiksa P2-S2 (dibuat bundle:r2)." },
+    { "id": "uji-manual-u08", "path": "Uji-Manual-Estimator-1712/Berkas/Dokumen-Awal", "keterangan": "XLSX manual lama untuk V4 U08 di p2-validasi-5; di luar repo." }
+  ]
+}

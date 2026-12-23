@@ -1,0 +1,65 @@
+{
+  "synthetic": true,
+  "edition": "TEST-1",
+  "region": "Kota Uji A",
+  "resources": [
+    {
+      "id": "SYN-M",
+      "kind": "bahan",
+      "name": "Campuran Uji",
+      "unit": "kg",
+      "price": 4000
+    },
+    {
+      "id": "SYN-L",
+      "kind": "upah",
+      "name": "Pelaksana Uji",
+      "unit": "OH",
+      "price": 80000
+    }
+  ],
+  "analysis": {
+    "code": "SYN-A",
+    "name": "Lapisan Uji",
+    "unit": "m2",
+    "overhead": 10,
+    "comps": [
+      [
+        "SYN-M",
+        3
+      ],
+      [
+        "SYN-L",
+        0.25
+      ]
+    ]
+  },
+  "qty": 10,
+  "expected": {
+    "direct": 320000,
+    "withMarkup": 352000,
+    "withManual": 385000
+  },
+  "reviewCases": [
+    {
+      "case": "A",
+      "when": "Same display code, two material grades",
+      "expect": "review"
+    },
+    {
+      "case": "B",
+      "when": "OH vs OJ, no conversion evidence",
+      "expect": "blocked"
+    },
+    {
+      "case": "C",
+      "when": "Other region, no local price",
+      "expect": "missing"
+    },
+    {
+      "case": "D",
+      "when": "Approved mapping, identical context",
+      "expect": "ready"
+    }
+  ]
+}

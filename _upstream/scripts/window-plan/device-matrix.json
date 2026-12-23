@@ -1,0 +1,89 @@
+{
+  "schema": 1,
+  "task": "WINDOW_PLAN",
+  "attempt": "WINDOW_PLAN-att1-2a371a",
+  "klaim": "TIDAK_ADA_PASS_PRODUK",
+  "catatan": "Matriks persiapan untuk R6/Q4/I11-I13. SINTETIS_LULUS berarti logika inti diuji harness otomatis dengan monitor sintetis, BUKAN GUI Windows nyata. BLOKIR_PERANGKAT berarti kombinasi fisik belum tersedia di mesin ini. Tidak ada baris yang boleh dianggap PASS produk.",
+  "status_nilai": {
+    "SINTETIS_LULUS": "Logika murni lulus harness otomatis; tanpa jendela GUI nyata.",
+    "INVENTARIS_SAJA": "Mesin/perangkat hanya diinventarisasi kolektor; belum diuji.",
+    "MANUAL_WAJIB": "Memerlukan pengujian manual di GUI/perangkat nyata oleh manusia.",
+    "BLOKIR_PERANGKAT": "Perangkat/kombinasi tidak tersedia pada mesin ini; belum dijalankan.",
+    "KEPUTUSAN": "Dukungan belum diputuskan pemilik produk.",
+    "BELUM_DIJALANKAN": "Belum ada bukti apa pun."
+  },
+  "dimensi": {
+    "os": ["Windows 10 22H2 x64", "Windows 11 x64", "Windows 11 ARM64 (keputusan)"],
+    "webview2": ["Evergreen minimum", "Evergreen terbaru", "Fixed Version offline"],
+    "perangkat": ["CPU 2 inti", "RAM 4 GB", "RAM 8 GB+", "GPU D3D11", "RDP/VM"],
+    "monitor": ["1 monitor", "2 monitor", "portrait", "koordinat negatif", "monitor dilepas", "dock hot-plug"],
+    "dpi": [100, 125, 150, 175, 200, 250, 300],
+    "regional": ["Indonesia", "en-US", "desimal koma"]
+  },
+  "prosedur_manual": [
+    { "id": "U01", "langkah": "Ubah ukuran jendela utama dan jendela anak; tidak boleh ada area kosong saat direntangkan." },
+    { "id": "U02", "langkah": "Maximize jendela anak lalu periksa isi dan tombol tetap terjangkau." },
+    { "id": "U03", "langkah": "Restore dari maximize; ukuran dan posisi kembali wajar (tidak keluar layar)." },
+    { "id": "U04", "langkah": "Minimize lalu pulihkan; fokus dan isi tidak hilang." },
+    { "id": "U05", "langkah": "Fullscreen (F11) lalu keluar; layout tidak rusak." },
+    { "id": "U06", "langkah": "Pindahkan jendela antar monitor dengan DPI berbeda; teks dan kontrol tidak kabur/terpotong." },
+    { "id": "U07", "langkah": "Ubah display scaling saat aplikasi terbuka; muat ulang dan periksa penempatan." },
+    { "id": "U08", "langkah": "Cabut monitor saat jendela berada di sana; jendela harus pindah ke monitor tersisa dan tetap terlihat." },
+    { "id": "U09", "langkah": "Pasang kembali monitor / restart aplikasi; jendela dan tata letak dipulihkan tanpa hilang data." },
+    { "id": "U10", "langkah": "Dua jendela proyek sama: edit di satu jendela terlihat dan konsisten di jendela lain." },
+    { "id": "U11", "langkah": "Tutup jendela saat penyimpanan gagal/disimulasikan gagal; tutup harus dibatalkan dengan alasan, bukan membuang edit." },
+    { "id": "U12", "langkah": "Format angka Indonesia vs en-US vs desimal koma; baca nilai dan dokumen cetak." },
+    { "id": "U13", "langkah": "Tutup dan buka ulang proyek; tata letak, panel, dan posisi jendela kembali seperti semula." }
+  ],
+  "baris": [
+    { "id": "E01", "kelas": "lingkungan", "konfigurasi": "Inventaris mesin uji saat ini (OS, WebView2, CPU/RAM/GPU, monitor, toolchain)", "status": "INVENTARIS_SAJA", "uji_otomatis": [], "uji_manual": [], "bukti": "01-lingkungan.txt, 02-matriks-perangkat.json" },
+    { "id": "E02", "kelas": "lingkungan", "konfigurasi": "Windows 10 22H2 x64", "status": "KEPUTUSAN", "uji_otomatis": [], "uji_manual": ["U01", "U09"], "bukti": "Keputusan dukungan OS dari pemilik" },
+    { "id": "E03", "kelas": "lingkungan", "konfigurasi": "Windows 11 x64 (build didukung)", "status": "MANUAL_WAJIB", "uji_otomatis": [], "uji_manual": ["U01", "U02", "U03", "U04", "U05", "U09"], "bukti": "Sesi GUI nyata + tangkapan layar" },
+    { "id": "E04", "kelas": "lingkungan", "konfigurasi": "Windows 11 ARM64", "status": "KEPUTUSAN", "uji_otomatis": [], "uji_manual": [], "bukti": "Keputusan arsitektur dari pemilik" },
+    { "id": "E05", "kelas": "lingkungan", "konfigurasi": "WebView2 evergreen minimum yang didukung", "status": "MANUAL_WAJIB", "uji_otomatis": [], "uji_manual": ["U01", "U09"], "bukti": "Versi minimum ditetapkan lalu diuji di mesin terisolasi" },
+    { "id": "E06", "kelas": "lingkungan", "konfigurasi": "WebView2 Fixed Version offline", "status": "MANUAL_WAJIB", "uji_otomatis": [], "uji_manual": ["U09"], "bukti": "Paket offline + hash + uji tanpa jaringan" },
+    { "id": "E07", "kelas": "lingkungan", "konfigurasi": "Batas bawah perangkat: CPU 2 inti, RAM 4 GB, GPU D3D11", "status": "MANUAL_WAJIB", "uji_otomatis": [], "uji_manual": ["U01", "U02", "U05"], "bukti": "Mesin/VM terbatas + catatan respons" },
+
+    { "id": "M01", "kelas": "monitor", "konfigurasi": "1 monitor 1366x768 @100%", "status": "SINTETIS_LULUS", "uji_otomatis": ["s01", "s11", "g01"], "uji_manual": ["U01", "U02", "U03"], "bukti": "10-harness-cargo-test.log, 20-geometri-ts.log" },
+    { "id": "M02", "kelas": "monitor", "konfigurasi": "1 monitor 1920x1080 @125%", "status": "SINTETIS_LULUS", "uji_otomatis": ["s07", "s11"], "uji_manual": ["U01", "U06"], "bukti": "10-harness-cargo-test.log" },
+    { "id": "M03", "kelas": "monitor", "konfigurasi": "1 monitor 1920x1080 @150%", "status": "SINTETIS_LULUS", "uji_otomatis": ["s07", "s14"], "uji_manual": ["U06"], "bukti": "10-harness-cargo-test.log" },
+    { "id": "M04", "kelas": "monitor", "konfigurasi": "1 monitor 3840x2160 @200%", "status": "SINTETIS_LULUS", "uji_otomatis": ["s11", "s13"], "uji_manual": ["U01", "U02", "U06"], "bukti": "10-harness-cargo-test.log" },
+    { "id": "M05", "kelas": "monitor", "konfigurasi": "2 monitor berdampingan, DPI sama (1920x1080 + 1280x1024)", "status": "BLOKIR_PERANGKAT", "uji_otomatis": ["s02", "s11"], "uji_manual": ["U01", "U02", "U03", "U05", "U06", "U08", "U09", "U10"], "bukti": "Butuh 2 monitor fisik; belum ada di mesin ini" },
+    { "id": "M06", "kelas": "monitor", "konfigurasi": "2 monitor DPI campuran (100% + 150%)", "status": "BLOKIR_PERANGKAT", "uji_otomatis": ["s03", "s07", "s14"], "uji_manual": ["U06", "U07", "U08"], "bukti": "Butuh 2 monitor fisik; belum ada di mesin ini" },
+    { "id": "M07", "kelas": "monitor", "konfigurasi": "Laptop @150% + monitor eksternal @100%", "status": "BLOKIR_PERANGKAT", "uji_otomatis": ["s03", "s14"], "uji_manual": ["U06", "U07", "U08", "U09"], "bukti": "Butuh perangkat laptop + eksternal" },
+    { "id": "M08", "kelas": "monitor", "konfigurasi": "Monitor portrait dan koordinat negatif (kiri/atas)", "status": "BLOKIR_PERANGKAT", "uji_otomatis": ["s05", "s12"], "uji_manual": ["U01", "U02", "U06"], "bukti": "Butuh monitor fisik portrait/posisi negatif" },
+    { "id": "M09", "kelas": "monitor", "konfigurasi": "Monitor kedua di atas monitor utama (y negatif)", "status": "BLOKIR_PERANGKAT", "uji_otomatis": ["s05", "s12"], "uji_manual": ["U06", "U08"], "bukti": "Butuh 2 monitor fisik" },
+    { "id": "M10", "kelas": "monitor", "konfigurasi": "Monitor dilepas saat jendela berada di sana", "status": "BLOKIR_PERANGKAT", "uji_otomatis": ["s04", "s09"], "uji_manual": ["U08", "U09"], "bukti": "Butuh 2 monitor fisik yang dapat dicabut" },
+    { "id": "M11", "kelas": "monitor", "konfigurasi": "Display scaling diubah saat aplikasi terbuka", "status": "BLOKIR_PERANGKAT", "uji_otomatis": ["s07"], "uji_manual": ["U06", "U07"], "bukti": "Butuh mesin dengan pengaturan skala yang dapat diubah" },
+    { "id": "M12", "kelas": "monitor", "konfigurasi": "Resolusi berubah / maximize / restore / minimize", "status": "MANUAL_WAJIB", "uji_otomatis": ["s11", "g01"], "uji_manual": ["U01", "U02", "U03", "U04"], "bukti": "Sesi GUI nyata" },
+    { "id": "M13", "kelas": "monitor", "konfigurasi": "Tutup lid laptop (jumlah monitor berubah)", "status": "BLOKIR_PERANGKAT", "uji_otomatis": ["s04"], "uji_manual": ["U08", "U09"], "bukti": "Butuh laptop" },
+    { "id": "M14", "kelas": "monitor", "konfigurasi": "Dock/hot-plug monitor saat aplikasi berjalan", "status": "BLOKIR_PERANGKAT", "uji_otomatis": ["s04", "s09"], "uji_manual": ["U08", "U09"], "bukti": "Butuh dock dan 2 monitor" },
+    { "id": "M15", "kelas": "monitor", "konfigurasi": "Sesi RDP/VM dengan DPI berbeda", "status": "BLOKIR_PERANGKAT", "uji_otomatis": ["s07"], "uji_manual": ["U06", "U07"], "bukti": "Butuh sesi RDP/VM terpisah" },
+    { "id": "M16", "kelas": "monitor", "konfigurasi": "Laporan area kerja tidak valid (keluar batas/nol)", "status": "SINTETIS_LULUS", "uji_otomatis": ["s06"], "uji_manual": [], "bukti": "10-harness-cargo-test.log" },
+    { "id": "M17", "kelas": "monitor", "konfigurasi": "Skala tidak masuk akal (0, NaN, 400%+)", "status": "SINTETIS_LULUS", "uji_otomatis": ["s07", "s13"], "uji_manual": [], "bukti": "10-harness-cargo-test.log" },
+
+    { "id": "R01", "kelas": "pemulihan", "konfigurasi": "Batas jendela tersimpan di luar layar setelah monitor berubah", "status": "SINTETIS_LULUS", "uji_otomatis": ["s04", "s11"], "uji_manual": ["U08", "U09"], "bukti": "10-harness-cargo-test.log" },
+    { "id": "R02", "kelas": "pemulihan", "konfigurasi": "Handshake tutup dua fase terputus (batal/gagal simpan)", "status": "SINTETIS_LULUS", "uji_otomatis": ["s08"], "uji_manual": ["U11"], "bukti": "10-harness-cargo-test.log" },
+    { "id": "R03", "kelas": "pemulihan", "konfigurasi": "Restart aplikasi dengan tata letak tersimpan", "status": "MANUAL_WAJIB", "uji_otomatis": ["s08"], "uji_manual": ["U09", "U13"], "bukti": "Sesi GUI nyata + berkas proyek" },
+    { "id": "R04", "kelas": "pemulihan", "konfigurasi": "Sistem tidak melaporkan monitor sama sekali", "status": "SINTETIS_LULUS", "uji_otomatis": ["s04"], "uji_manual": [], "bukti": "10-harness-cargo-test.log" },
+    { "id": "R05", "kelas": "pemulihan", "konfigurasi": "Proyek ditutup saat jendela-jendelanya masih terbuka", "status": "SINTETIS_LULUS", "uji_otomatis": ["s08"], "uji_manual": ["U10"], "bukti": "10-harness-cargo-test.log" },
+    { "id": "R06", "kelas": "pemulihan", "konfigurasi": "Dua jendela pada monitor yang dilepas", "status": "SINTETIS_LULUS", "uji_otomatis": ["s09"], "uji_manual": ["U08", "U09"], "bukti": "10-harness-cargo-test.log" },
+    { "id": "R07", "kelas": "pemulihan", "konfigurasi": "Float docking di layar yang dilepas (lapisan frontend)", "status": "MANUAL_WAJIB", "uji_otomatis": ["g01", "g03"], "uji_manual": ["U08", "U13"], "bukti": "Uji GUI/Playwright dengan layar berubah" },
+
+    { "id": "D01", "kelas": "dpi", "konfigurasi": "Matriks skala 100/125/150/175/200/250/300%", "status": "SINTETIS_LULUS", "uji_otomatis": ["s14"], "uji_manual": ["U06", "U07"], "bukti": "10-harness-cargo-test.log (subset 100/125/150/200); sisanya manual" },
+    { "id": "D02", "kelas": "dpi", "konfigurasi": "Jendela dipindah antar monitor DPI campuran", "status": "SINTETIS_LULUS", "uji_otomatis": ["s03", "s14"], "uji_manual": ["U06"], "bukti": "10-harness-cargo-test.log" },
+    { "id": "D03", "kelas": "dpi", "konfigurasi": "Skala di luar batas dijinakkan, bukan membengkak", "status": "SINTETIS_LULUS", "uji_otomatis": ["s07", "s13"], "uji_manual": [], "bukti": "10-harness-cargo-test.log" },
+    { "id": "D04", "kelas": "dpi", "konfigurasi": "Ukuran minimum jendela tetap terlihat pada DPI tinggi", "status": "SINTETIS_LULUS", "uji_otomatis": ["s11"], "uji_manual": ["U01"], "bukti": "10-harness-cargo-test.log" },
+
+    { "id": "P01", "kelas": "izin", "konfigurasi": "Izin minimal O15: operasi monitor hanya-baca dari jendela anak; pindah/daftar hanya dari jendela utama", "status": "SINTETIS_LULUS", "uji_otomatis": ["s10"], "uji_manual": [], "bukti": "10-harness-cargo-test.log" },
+    { "id": "H01", "kelas": "harness", "konfigurasi": "Kontrol negatif: asersi harness peka terhadap nilai salah", "status": "SINTETIS_LULUS", "uji_otomatis": ["s15"], "uji_manual": [], "bukti": "10-harness-cargo-test.log" },
+
+    { "id": "G01", "kelas": "geometri", "konfigurasi": "fitRect: jepit ke area, ukuran minimum, nilai tidak sah", "status": "SINTETIS_LULUS", "uji_otomatis": ["g01"], "uji_manual": ["U01"], "bukti": "20-geometri-ts.log" },
+    { "id": "G02", "kelas": "geometri", "konfigurasi": "fitShares: ruang sempit dibagi adil, ruang cukup mempertahankan bobot", "status": "SINTETIS_LULUS", "uji_otomatis": ["g02"], "uji_manual": ["U01"], "bukti": "20-geometri-ts.log" },
+    { "id": "G03", "kelas": "geometri", "konfigurasi": "Idempotensi fitRect dan invarian hasil fitShares", "status": "SINTETIS_LULUS", "uji_otomatis": ["g03"], "uji_manual": [], "bukti": "20-geometri-ts.log" },
+
+    { "id": "L01", "kelas": "regional", "konfigurasi": "Format angka Indonesia", "status": "MANUAL_WAJIB", "uji_otomatis": [], "uji_manual": ["U12"], "bukti": "Sesi GUI nyata + dokumen cetak" },
+    { "id": "L02", "kelas": "regional", "konfigurasi": "Format angka en-US", "status": "MANUAL_WAJIB", "uji_otomatis": [], "uji_manual": ["U12"], "bukti": "Sesi GUI nyata" },
+    { "id": "L03", "kelas": "regional", "konfigurasi": "Lokal desimal koma (mis. id-ID/de-DE)", "status": "MANUAL_WAJIB", "uji_otomatis": [], "uji_manual": ["U12"], "bukti": "Sesi GUI nyata" }
+  ]
+}

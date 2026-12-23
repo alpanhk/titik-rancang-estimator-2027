@@ -1,0 +1,49 @@
+/* Panel Harga Katalog (agen 2 · P0.3) — awalan .cat-, memakai token globals.css yang ada. */
+.cat { display: flex; flex-direction: column; height: 100%; min-height: 0; min-width: 0; }
+.cat-body { flex: 1; min-height: 0; overflow-y: auto; padding: 6px 8px 10px; display: flex; flex-direction: column; gap: 8px; }
+.cat-sec { display: flex; flex-direction: column; gap: 4px; }
+.cat-sec > .sub-h { display: flex; align-items: center; gap: 6px; }
+.cat-note { display: flex; gap: 6px; align-items: flex-start; padding: 5px 8px; border: 1px solid var(--line2); background: var(--panel2); color: var(--muted); }
+.cat-note.warn { border-color: #e7cf8c; background: var(--warn-bg); color: var(--warn); }
+.cat-note svg { margin-top: 1px; }
+.cat-searchrow { display: flex; gap: 5px; align-items: center; }
+.cat-searchrow .srch { flex: 1 1 auto; height: 26px; }
+.cat-hits { border: 1px solid var(--line); background: #fff; max-height: 232px; overflow-y: auto; }
+.cat-hit { display: flex; flex-direction: column; gap: 1px; width: 100%; text-align: left; padding: 4px 8px; border-bottom: 1px solid var(--line2); }
+.cat-hit:last-child { border-bottom: none; }
+.cat-hit:hover { background: #f1f5fa; }
+.cat-hit.on { background: var(--acc2); box-shadow: inset 3px 0 0 var(--acc); }
+.cat-hit .cat-hit-t { display: flex; gap: 6px; align-items: baseline; min-width: 0; }
+.cat-hit .code { color: #3a5a86; font-weight: 600; font-variant-numeric: tabular-nums; flex: none; }
+.cat-hit .nm { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.cat-hit .meta { color: var(--muted); font-size: 11px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.cat-detail { border: 1px solid var(--line2); background: #fff; display: flex; flex-direction: column; }
+.cat-detail-h { display: flex; flex-wrap: wrap; gap: 3px 8px; align-items: baseline; padding: 5px 8px; border-bottom: 1px solid var(--line2); background: #fafbfc; }
+.cat-detail-h b { color: var(--acc); }
+.cat-obs { display: flex; flex-direction: column; }
+.cat-obs-r { display: flex; align-items: center; gap: 6px; padding: 4px 8px; border-bottom: 1px solid var(--line2); flex-wrap: wrap; }
+.cat-obs-r:last-child { border-bottom: none; }
+.cat-obs-r .pr { margin-left: auto; font-weight: 600; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.cat-exc { display: flex; align-items: center; gap: 6px; padding: 3px 8px; border: 1px solid var(--line2); background: #fff; }
+.cat-exc .t { flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; text-align: left; }
+.cat-manual { display: flex; flex-direction: column; gap: 6px; }
+.cat-manual .row { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; }
+.cat-price { width: 140px; height: 24px; padding: 0 6px; border: 1px solid #b7c0cc; border-radius: 2px; background: #fff; font-variant-numeric: tabular-nums; text-align: right; }
+.cat-comp { display: grid; grid-template-columns: 1fr auto auto; gap: 4px 8px; align-items: center; padding: 4px 8px; border-bottom: 1px solid var(--line2); }
+.cat-comp:last-child { border-bottom: none; }
+.cat-prev { border: 1px solid var(--line); background: #fff; display: flex; flex-direction: column; }
+.cat-prev-h { display: flex; align-items: center; gap: 8px; padding: 5px 8px; border-bottom: 1px solid var(--line2); background: #fafbfc; flex-wrap: wrap; }
+.cat-prev .tot { display: grid; grid-template-columns: 1fr auto; gap: 2px 12px; padding: 6px 8px; border-bottom: 1px solid var(--line2); font-variant-numeric: tabular-nums; }
+.cat-prev .tot .k { color: var(--muted); }
+.cat-prev .tot .v { text-align: right; font-weight: 600; white-space: nowrap; }
+.cat-reasons { display: flex; flex-direction: column; gap: 2px; padding: 6px 8px; color: var(--warn); }
+.cat-reasons .r { display: flex; gap: 6px; align-items: flex-start; }
+.cat-actions { display: flex; gap: 6px; align-items: center; padding: 6px 8px; border-top: 1px solid var(--line2); background: var(--panel2); flex-wrap: wrap; }
+.cat .btn { display: inline-flex; align-items: center; gap: 5px; height: 24px; padding: 0 10px; border: 1px solid #b7c0cc; border-radius: 2px; background: #fff; white-space: nowrap; }
+.cat .btn:hover:not(:disabled) { background: var(--acc2); }
+.cat .btn.primary { background: var(--acc); border-color: var(--acc-h); color: #fff; font-weight: 600; }
+.cat .btn.primary:hover:not(:disabled) { background: var(--acc-h); }
+.cat .btn:disabled { opacity: .45; }
+.cat .scope-row { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; }
+.cat .scope-names { color: var(--muted); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+@container (max-width: 420px) { .cat-comp { grid-template-columns: 1fr auto; } .cat .btn .lbl2 { display: none; } }

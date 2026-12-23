@@ -1,0 +1,30 @@
+/* R2 · Panel Lisensi. Awalan .lic-, memakai token globals.css. */
+.lic-panel { display: flex; flex-direction: column; gap: 8px; padding: 8px; overflow: auto; height: 100%; }
+.lic-hero { display: flex; gap: 10px; align-items: flex-start; padding: 10px 12px; border: 1px solid var(--line2); background: var(--panel2); }
+.lic-hero.ok { border-color: #2f7d4f; }
+.lic-hero.warn { border-color: var(--warn); background: var(--warn-bg); }
+.lic-hero.err { border-color: var(--warn); }
+.lic-hero-ico svg { width: 26px; height: 26px; }
+.lic-hero.ok .lic-hero-ico { color: #2f7d4f; }
+.lic-hero.info .lic-hero-ico { color: var(--muted); }
+.lic-hero.warn .lic-hero-ico, .lic-hero.err .lic-hero-ico { color: var(--warn); }
+.lic-hero-text { min-width: 0; }
+.lic-hero-text h3 { margin: 2px 0 4px; font-size: 15px; }
+.lic-hero-text p { margin: 0; color: var(--muted); overflow-wrap: anywhere; }
+.lic-badge { display: inline-block; font-size: 11px; font-weight: 600; text-transform: uppercase; letter-spacing: .03em; color: var(--muted); }
+.lic-card { border: 1px solid var(--line2); background: #fff; padding: 8px 10px; }
+.lic-card h4 { margin: 0 0 6px; font-size: 12px; text-transform: uppercase; letter-spacing: .03em; color: var(--muted); }
+.lic-card dl { display: grid; grid-template-columns: max-content 1fr; gap: 2px 10px; margin: 0 0 6px; }
+.lic-card dt { color: var(--muted); }
+.lic-card dd { margin: 0; overflow-wrap: anywhere; }
+.lic-note { margin: 6px 0 0; color: var(--muted); font-size: 11px; line-height: 1.45; }
+.lic-note svg { width: 12px; height: 12px; vertical-align: -2px; }
+.lic-actions { display: flex; gap: 6px; flex-wrap: wrap; align-items: center; margin-top: 6px; }
+.lic-error { display: flex; gap: 6px; align-items: flex-start; margin-top: 6px; padding: 6px 8px; background: var(--warn-bg); border: 1px solid var(--warn); overflow-wrap: anywhere; }
+.lic-error svg { flex: none; width: 14px; height: 14px; margin-top: 1px; }
+.lic-request { width: 100%; box-sizing: border-box; resize: vertical; font-family: ui-monospace, Consolas, monospace; font-size: 11px; line-height: 1.4; border: 1px solid var(--line2); background: var(--panel2); color: inherit; padding: 6px; }
+.lic-problems { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 4px; }
+.lic-problems li { display: flex; gap: 6px; align-items: flex-start; overflow-wrap: anywhere; }
+.lic-problems li svg { flex: none; width: 14px; height: 14px; margin-top: 1px; }
+.lic-problems li.error { color: var(--warn); }
+.lic-problems li.info { color: var(--muted); }

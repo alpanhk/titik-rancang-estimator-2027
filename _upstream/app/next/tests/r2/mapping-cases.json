@@ -1,0 +1,163 @@
+{
+  "synthetic": true,
+  "version": "TEST-1",
+  "regions": [
+    "A",
+    "B"
+  ],
+  "resources": [
+    {
+      "id": "SYN-M",
+      "kind": "bahan",
+      "name": "Campuran Uji",
+      "spec": "T1",
+      "unit": "kg"
+    },
+    {
+      "id": "SYN-L",
+      "kind": "upah",
+      "name": "Pelaksana Uji",
+      "spec": "L1",
+      "unit": "OH"
+    },
+    {
+      "id": "SYN-B",
+      "kind": "bahan",
+      "name": "Campuran Uji",
+      "spec": "T2",
+      "unit": "kg"
+    }
+  ],
+  "observations": [
+    {
+      "id": "O1",
+      "region": "A",
+      "resource": "SYN-M",
+      "unit": "kg",
+      "min": 3500,
+      "max": 4000
+    },
+    {
+      "id": "O2",
+      "region": "A",
+      "resource": "SYN-L",
+      "unit": "OH",
+      "min": 80000,
+      "max": 80000
+    },
+    {
+      "id": "O3",
+      "region": "B",
+      "resource": "SYN-L",
+      "unit": "OJ",
+      "min": 10000,
+      "max": 10000
+    },
+    {
+      "id": "O4",
+      "region": "A",
+      "resource": "SYN-B",
+      "unit": "kg",
+      "min": 4300,
+      "max": 5200
+    }
+  ],
+  "analyses": [
+    {
+      "code": "SYN-A",
+      "unit": "m2",
+      "components": [
+        [
+          "SYN-M",
+          3
+        ],
+        [
+          "SYN-L",
+          0.25
+        ]
+      ]
+    },
+    {
+      "code": "SYN-B",
+      "unit": "m2",
+      "components": [
+        [
+          "SYN-M",
+          1.5
+        ],
+        [
+          "SYN-L",
+          0.1
+        ]
+      ]
+    },
+    {
+      "code": "SYN-C",
+      "unit": "m2",
+      "components": [
+        [
+          "SYN-B",
+          2
+        ]
+      ]
+    }
+  ],
+  "cases": [
+    {
+      "id": "verified",
+      "region": "A",
+      "analysis": "SYN-A",
+      "policy": "max",
+      "verified": true,
+      "expect": "ready",
+      "directPerUnit": 32000
+    },
+    {
+      "id": "range",
+      "region": "A",
+      "analysis": "SYN-A",
+      "verified": true,
+      "expect": "review"
+    },
+    {
+      "id": "other-region",
+      "region": "B",
+      "resource": "SYN-M",
+      "expect": "missing"
+    },
+    {
+      "id": "unit",
+      "region": "B",
+      "resource": "SYN-L",
+      "expectedUnit": "OH",
+      "expect": "blocked"
+    },
+    {
+      "id": "spec",
+      "region": "A",
+      "name": "Campuran Uji",
+      "unit": "kg",
+      "expect": "review"
+    },
+    {
+      "id": "manual",
+      "region": "A",
+      "resource": "SYN-M",
+      "policy": "max",
+      "override": 5000,
+      "expect": "ready",
+      "effective": 5000
+    },
+    {
+      "id": "shared",
+      "region": "A",
+      "analyses": [
+        "SYN-A",
+        "SYN-B"
+      ],
+      "verified": true,
+      "expect": "review",
+      "expectedRangeDecisions": 1
+    }
+  ]
+}

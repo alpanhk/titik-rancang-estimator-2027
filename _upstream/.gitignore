@@ -1,0 +1,22 @@
+node_modules/
+.next/
+target/
+.rust-cache/
+dist-desktop/
+.build/
+out/
+test-tmp/
+*.tsbuildinfo
+*.log
+*.exe
+*.dll
+*.db
+*.sqlite*
+*.xlsx
+*.pdf
+*.trnext*
+.env*
+*.key
+*.pem
+# Keluaran QA lokal (E2E menulis profil Edge + laporan ke app/koordinasi/qa)
+app/koordinasi/

@@ -1,0 +1,10 @@
+{
+  "extends": "../../tsconfig.json",
+  "include": [
+    "../../src/domain/volumeP5.ts",
+    "../../src/panels/volumeP5.tsx",
+    "./1-parameter.test.ts",
+    "./2-template.test.ts",
+    "./3-ui.test.tsx"
+  ]
+}

@@ -1,0 +1,1290 @@
+[
+  {
+    "code": "TR.U.L01",
+    "kind": "upah",
+    "name": "Pekerja",
+    "unit": "OH",
+    "legacyId": "L01",
+    "ref": "TR-DB-2027.1-OFFLINE · L.01 · Pekerja konstruksi umum (8 jam kerja/hari)"
+  },
+  {
+    "code": "TR.U.L02",
+    "kind": "upah",
+    "name": "Tukang batu",
+    "unit": "OH",
+    "legacyId": "L02",
+    "ref": "TR-DB-2027.1-OFFLINE · L.02 · Tukang pasangan batu, plesteran, acian, keramik"
+  },
+  {
+    "code": "TR.U.L03",
+    "kind": "upah",
+    "name": "Tukang kayu",
+    "unit": "OH",
+    "legacyId": "L03",
+    "ref": "TR-DB-2027.1-OFFLINE · L.03 · Tukang kayu bekisting, kusen, plafon & atap"
+  },
+  {
+    "code": "TR.U.L04",
+    "kind": "upah",
+    "name": "Tukang besi",
+    "unit": "OH",
+    "legacyId": "L04",
+    "ref": "TR-DB-2027.1-OFFLINE · L.04 · Tukang pembesian beton tulangan polos/ulir"
+  },
+  {
+    "code": "TR.U.L05",
+    "kind": "upah",
+    "name": "Tukang cat",
+    "unit": "OH",
+    "legacyId": "L05",
+    "ref": "TR-DB-2027.1-OFFLINE · L.05 · Tukang pengecatan tembok, kayu, besi & coating"
+  },
+  {
+    "code": "TR.U.L06",
+    "kind": "upah",
+    "name": "Kepala tukang",
+    "unit": "OH",
+    "legacyId": "L06",
+    "ref": "TR-DB-2027.1-OFFLINE · L.06 · Kepala tukang pengawas mutu kelompok kerja"
+  },
+  {
+    "code": "TR.U.L07",
+    "kind": "upah",
+    "name": "Mandor",
+    "unit": "OH",
+    "legacyId": "L07",
+    "ref": "TR-DB-2027.1-OFFLINE · L.07 · Mandor lapangan pengendali tenaga & produksi"
+  },
+  {
+    "code": "TR.U.L08",
+    "kind": "upah",
+    "name": "Tukang listrik",
+    "unit": "OH",
+    "legacyId": "L08",
+    "ref": "TR-DB-2027.1-OFFLINE · L.08 · Instalatur listrik arus kuat & arus lemah bersertifikat"
+  },
+  {
+    "code": "TR.U.L09",
+    "kind": "upah",
+    "name": "Tukang pipa",
+    "unit": "OH",
+    "legacyId": "L09",
+    "ref": "TR-DB-2027.1-OFFLINE · L.09 · Tukang plambing air bersih, air kotor & sanitair"
+  },
+  {
+    "code": "TR.U.L10",
+    "kind": "upah",
+    "name": "Tukang aluminium",
+    "unit": "OH",
+    "legacyId": "L10",
+    "ref": "TR-DB-2027.1-OFFLINE · L.10 · Tukang kusen aluminium, kaca & ACP fasad"
+  },
+  {
+    "code": "TR.U.L11",
+    "kind": "upah",
+    "name": "Tukang las konstruksi",
+    "unit": "OH",
+    "legacyId": "L11",
+    "ref": "TR-DB-2027.1-OFFLINE · L.11 · Juru las listrik konstruksi baja bersertifikat"
+  },
+  {
+    "code": "TR.U.L12",
+    "kind": "upah",
+    "name": "Tukang erector baja",
+    "unit": "OH",
+    "legacyId": "L12",
+    "ref": "TR-DB-2027.1-OFFLINE · L.12 · Tukang perakitan & ereksi baja profil WF/rangka ruang"
+  },
+  {
+    "code": "TR.U.L13",
+    "kind": "upah",
+    "name": "Operator alat berat",
+    "unit": "OH",
+    "legacyId": "L13",
+    "ref": "TR-DB-2027.1-OFFLINE · L.13 · Operator excavator, crane, bore pile & roller (SIO)"
+  },
+  {
+    "code": "TR.U.L14",
+    "kind": "upah",
+    "name": "Pembantu operator",
+    "unit": "OH",
+    "legacyId": "L14",
+    "ref": "TR-DB-2027.1-OFFLINE · L.14 · Pembantu operator alat berat / helper mekanik"
+  },
+  {
+    "code": "TR.U.L15",
+    "kind": "upah",
+    "name": "Mekanik alat",
+    "unit": "OH",
+    "legacyId": "L15",
+    "ref": "TR-DB-2027.1-OFFLINE · L.15 · Mekanik pemeliharaan peralatan konstruksi"
+  },
+  {
+    "code": "TR.U.L16",
+    "kind": "upah",
+    "name": "Juru ukur (Surveyor)",
+    "unit": "OH",
+    "legacyId": "L16",
+    "ref": "TR-DB-2027.1-OFFLINE · L.16 · Surveyor pengukuran topografi & stake-out gedung"
+  },
+  {
+    "code": "TR.U.L17",
+    "kind": "upah",
+    "name": "Pembantu juru ukur",
+    "unit": "OH",
+    "legacyId": "L17",
+    "ref": "TR-DB-2027.1-OFFLINE · L.17 · Asisten juru ukur pemegang rambu/prisma"
+  },
+  {
+    "code": "TR.U.L18",
+    "kind": "upah",
+    "name": "Petugas K3 konstruksi",
+    "unit": "OH",
+    "legacyId": "L18",
+    "ref": "TR-DB-2027.1-OFFLINE · L.18 · Petugas Keselamatan Konstruksi harian lapangan"
+  },
+  {
+    "code": "TR.U.L19",
+    "kind": "upah",
+    "name": "Ahli Muda K3 konstruksi",
+    "unit": "OB",
+    "legacyId": "L19",
+    "ref": "TR-DB-2027.1-OFFLINE · L.19 · Ahli Muda K3 Konstruksi bersertifikat BNSP/LPJK"
+  },
+  {
+    "code": "TR.U.L20",
+    "kind": "upah",
+    "name": "Tukang taman & lanskap",
+    "unit": "OH",
+    "legacyId": "L20",
+    "ref": "TR-DB-2027.1-OFFLINE · L.20 · Tukang penanaman pohon, rumput & tata hijau"
+  },
+  {
+    "code": "TR.U.L21",
+    "kind": "upah",
+    "name": "Tukang waterproofing",
+    "unit": "OH",
+    "legacyId": "L21",
+    "ref": "TR-DB-2027.1-OFFLINE · L.21 · Aplikator waterproofing membrane bakar & coating"
+  },
+  {
+    "code": "TR.U.L22",
+    "kind": "upah",
+    "name": "Teknisi proteksi kebakaran",
+    "unit": "OH",
+    "legacyId": "L22",
+    "ref": "TR-DB-2027.1-OFFLINE · L.22 · Teknisi instalasi hydrant, sprinkler & fire alarm"
+  },
+  {
+    "code": "TR.U.L23",
+    "kind": "upah",
+    "name": "Teknisi tata udara (HVAC)",
+    "unit": "OH",
+    "legacyId": "L23",
+    "ref": "TR-DB-2027.1-OFFLINE · L.23 · Teknisi pemasangan & commissioning AC split/cassette"
+  },
+  {
+    "code": "TR.U.L24",
+    "kind": "upah",
+    "name": "Sopir / pengemudi proyek",
+    "unit": "OH",
+    "legacyId": "L24",
+    "ref": "TR-DB-2027.1-OFFLINE · L.24 · Pengemudi kendaraan operasional & angkutan material"
+  },
+  {
+    "code": "TR.B.M01",
+    "kind": "bahan",
+    "name": "Semen Portland",
+    "unit": "kg",
+    "legacyId": "M01",
+    "ref": "TR-DB-2027.1-OFFLINE · M.01 · Semen Portland Tipe I / PCC SNI 2049"
+  },
+  {
+    "code": "TR.B.M02",
+    "kind": "bahan",
+    "name": "Pasir beton",
+    "unit": "m³",
+    "legacyId": "M02",
+    "ref": "TR-DB-2027.1-OFFLINE · M.02 · Agregat halus beton kadar lumpur < 5% SNI"
+  },
+  {
+    "code": "TR.B.M03",
+    "kind": "bahan",
+    "name": "Kerikil / split 2–3 cm",
+    "unit": "m³",
+    "legacyId": "M03",
+    "ref": "TR-DB-2027.1-OFFLINE · M.03 · Agregat kasar batu pecah mesin 20–30 mm"
+  },
+  {
+    "code": "TR.B.M04",
+    "kind": "bahan",
+    "name": "Pasir pasang",
+    "unit": "m³",
+    "legacyId": "M04",
+    "ref": "TR-DB-2027.1-OFFLINE · M.04 · Pasir pasang pasangan bata & plesteran bersih"
+  },
+  {
+    "code": "TR.B.M05",
+    "kind": "bahan",
+    "name": "Pasir urug",
+    "unit": "m³",
+    "legacyId": "M05",
+    "ref": "TR-DB-2027.1-OFFLINE · M.05 · Pasir urug bawah pondasi, lantai & paving"
+  },
+  {
+    "code": "TR.B.M06",
+    "kind": "bahan",
+    "name": "Beton ready mix fc' 25 MPa",
+    "unit": "m³",
+    "legacyId": "M06",
+    "ref": "TR-DB-2027.1-OFFLINE · M.06 · Beton siap pakai mutu fc' 25 MPa (setara K-300) slump 12±2 cm"
+  },
+  {
+    "code": "TR.B.M07",
+    "kind": "bahan",
+    "name": "Besi beton ulir BjTS 420",
+    "unit": "kg",
+    "legacyId": "M07",
+    "ref": "TR-DB-2027.1-OFFLINE · M.07 · Baja tulangan beton sirip/ulir BjTS 420B SNI 2052"
+  },
+  {
+    "code": "TR.B.M08",
+    "kind": "bahan",
+    "name": "Kawat beton",
+    "unit": "kg",
+    "legacyId": "M08",
+    "ref": "TR-DB-2027.1-OFFLINE · M.08 · Kawat bendrat pengikat tulangan Ø 1 mm"
+  },
+  {
+    "code": "TR.B.M09",
+    "kind": "bahan",
+    "name": "Multiplek 12 mm",
+    "unit": "lbr",
+    "legacyId": "M09",
+    "ref": "TR-DB-2027.1-OFFLINE · M.09 · Kayu lapis bekisting tebal 12 mm ukuran 122×244 cm"
+  },
+  {
+    "code": "TR.B.M10",
+    "kind": "bahan",
+    "name": "Kayu kaso 5/7",
+    "unit": "m³",
+    "legacyId": "M10",
+    "ref": "TR-DB-2027.1-OFFLINE · M.10 · Kayu kelas III meranti/setara ukuran 5×7 cm bekisting"
+  },
+  {
+    "code": "TR.B.M11",
+    "kind": "bahan",
+    "name": "Paku 5–12 cm",
+    "unit": "kg",
+    "legacyId": "M11",
+    "ref": "TR-DB-2027.1-OFFLINE · M.11 · Paku kayu biasa campuran ukuran 5 cm s/d 12 cm"
+  },
+  {
+    "code": "TR.B.M12",
+    "kind": "bahan",
+    "name": "Minyak bekisting",
+    "unit": "L",
+    "legacyId": "M12",
+    "ref": "TR-DB-2027.1-OFFLINE · M.12 · Pelumas cetakan beton (form oil / mould release)"
+  },
+  {
+    "code": "TR.B.M13",
+    "kind": "bahan",
+    "name": "Bata ringan AAC t=10 cm",
+    "unit": "m³",
+    "legacyId": "M13",
+    "ref": "TR-DB-2027.1-OFFLINE · M.13 · Bata ringan autoclaved aerated concrete 60×20×10 cm"
+  },
+  {
+    "code": "TR.B.M14",
+    "kind": "bahan",
+    "name": "Mortar perekat bata ringan",
+    "unit": "kg",
+    "legacyId": "M14",
+    "ref": "TR-DB-2027.1-OFFLINE · M.14 · Semen instan thinbed perekat bata ringan"
+  },
+  {
+    "code": "TR.B.M15",
+    "kind": "bahan",
+    "name": "Mortar plester",
+    "unit": "kg",
+    "legacyId": "M15",
+    "ref": "TR-DB-2027.1-OFFLINE · M.15 · Semen instan plesteran dinding"
+  },
+  {
+    "code": "TR.B.M16",
+    "kind": "bahan",
+    "name": "Mortar acian",
+    "unit": "kg",
+    "legacyId": "M16",
+    "ref": "TR-DB-2027.1-OFFLINE · M.16 · Semen instan acian halus interior/eksterior"
+  },
+  {
+    "code": "TR.B.M17",
+    "kind": "bahan",
+    "name": "Granit 60×60 polished",
+    "unit": "m²",
+    "legacyId": "M17",
+    "ref": "TR-DB-2027.1-OFFLINE · M.17 · Homogeneous tile / granit lantai 60×60 cm kilap KW1"
+  },
+  {
+    "code": "TR.B.M18",
+    "kind": "bahan",
+    "name": "Keramik lantai 30×30 anti-slip",
+    "unit": "m²",
+    "legacyId": "M18",
+    "ref": "TR-DB-2027.1-OFFLINE · M.18 · Keramik lantai kamar mandi tekstur kasar 30×30 cm KW1"
+  },
+  {
+    "code": "TR.B.M19",
+    "kind": "bahan",
+    "name": "Keramik dinding 30×60",
+    "unit": "m²",
+    "legacyId": "M19",
+    "ref": "TR-DB-2027.1-OFFLINE · M.19 · Keramik dinding kamar mandi/dapur 30×60 cm rectified"
+  },
+  {
+    "code": "TR.B.M20",
+    "kind": "bahan",
+    "name": "Semen nat",
+    "unit": "kg",
+    "legacyId": "M20",
+    "ref": "TR-DB-2027.1-OFFLINE · M.20 · Pengisi nat keramik/granit tahan jamur"
+  },
+  {
+    "code": "TR.B.M21",
+    "kind": "bahan",
+    "name": "Rangka hollow galvalum 40×40",
+    "unit": "m'",
+    "legacyId": "M21",
+    "ref": "TR-DB-2027.1-OFFLINE · M.21 · Besi hollow zincalume plafon 40×40×0,35 mm"
+  },
+  {
+    "code": "TR.B.M22",
+    "kind": "bahan",
+    "name": "Gypsum board 9 mm",
+    "unit": "lbr",
+    "legacyId": "M22",
+    "ref": "TR-DB-2027.1-OFFLINE · M.22 · Papan gypsum standar tebal 9 mm ukuran 120×240 cm"
+  },
+  {
+    "code": "TR.B.M23",
+    "kind": "bahan",
+    "name": "Compound gypsum",
+    "unit": "kg",
+    "legacyId": "M23",
+    "ref": "TR-DB-2027.1-OFFLINE · M.23 · Cornice adhesive / kompon sambungan plafon gypsum"
+  },
+  {
+    "code": "TR.B.M24",
+    "kind": "bahan",
+    "name": "Cat tembok interior",
+    "unit": "kg",
+    "legacyId": "M24",
+    "ref": "TR-DB-2027.1-OFFLINE · M.24 · Cat tembok akrilik emulsi interior low-VOC standar"
+  },
+  {
+    "code": "TR.B.M25",
+    "kind": "bahan",
+    "name": "Cat tembok eksterior",
+    "unit": "kg",
+    "legacyId": "M25",
+    "ref": "TR-DB-2027.1-OFFLINE · M.25 · Cat tembok eksterior weathershield tahan cuaca & UV"
+  },
+  {
+    "code": "TR.B.M26",
+    "kind": "bahan",
+    "name": "Plamir tembok",
+    "unit": "kg",
+    "legacyId": "M26",
+    "ref": "TR-DB-2027.1-OFFLINE · M.26 · Wall filler / plamir pendempul permukaan dinding dalam"
+  },
+  {
+    "code": "TR.B.M27",
+    "kind": "bahan",
+    "name": "Cat dasar alkali sealer",
+    "unit": "kg",
+    "legacyId": "M27",
+    "ref": "TR-DB-2027.1-OFFLINE · M.27 · Alkali resisting primer sealer dinding baru"
+  },
+  {
+    "code": "TR.B.M28",
+    "kind": "bahan",
+    "name": "Waterproofing membrane bakar 3 mm",
+    "unit": "m²",
+    "legacyId": "M28",
+    "ref": "TR-DB-2027.1-OFFLINE · M.28 · Torch-on bitumen membrane tebal 3 mm dak beton"
+  },
+  {
+    "code": "TR.B.M29",
+    "kind": "bahan",
+    "name": "Baja ringan kanal C75",
+    "unit": "m'",
+    "legacyId": "M29",
+    "ref": "TR-DB-2027.1-OFFLINE · M.29 · Profil kanal C75.0,75 G550 AZ100 SNI 8399"
+  },
+  {
+    "code": "TR.B.M30",
+    "kind": "bahan",
+    "name": "Reng baja ringan",
+    "unit": "m'",
+    "legacyId": "M30",
+    "ref": "TR-DB-2027.1-OFFLINE · M.30 · Profil reng asimetris R30.0,45 G550 AZ100"
+  },
+  {
+    "code": "TR.B.M31",
+    "kind": "bahan",
+    "name": "Genteng metal pasir",
+    "unit": "m²",
+    "legacyId": "M31",
+    "ref": "TR-DB-2027.1-OFFLINE · M.31 · Penutup atap genteng metal berpasir t=0,35 mm"
+  },
+  {
+    "code": "TR.B.M32",
+    "kind": "bahan",
+    "name": "Pipa PVC AW 3/4\"",
+    "unit": "m'",
+    "legacyId": "M32",
+    "ref": "TR-DB-2027.1-OFFLINE · M.32 · Pipa PVC kelas AW tekanan kerja 10 kg/cm² Ø 3/4 inci"
+  },
+  {
+    "code": "TR.B.M33",
+    "kind": "bahan",
+    "name": "Pipa PVC D 4\"",
+    "unit": "m'",
+    "legacyId": "M33",
+    "ref": "TR-DB-2027.1-OFFLINE · M.33 · Pipa PVC kelas D air buangan/hujan Ø 4 inci"
+  },
+  {
+    "code": "TR.B.M34",
+    "kind": "bahan",
+    "name": "Kloset duduk + aksesoris",
+    "unit": "unit",
+    "legacyId": "M34",
+    "ref": "TR-DB-2027.1-OFFLINE · M.34 · Kloset duduk porselen dual flush + jet shower + stop valve"
+  },
+  {
+    "code": "TR.B.M35",
+    "kind": "bahan",
+    "name": "Wastafel + kran",
+    "unit": "unit",
+    "legacyId": "M35",
+    "ref": "TR-DB-2027.1-OFFLINE · M.35 · Wastafel gantung/meja porselen + kran dingin + sifon + cermin"
+  },
+  {
+    "code": "TR.B.M36",
+    "kind": "bahan",
+    "name": "Kabel NYM 3×2,5 mm²",
+    "unit": "m'",
+    "legacyId": "M36",
+    "ref": "TR-DB-2027.1-OFFLINE · M.36 · Kabel instalasi tembaga berisolasi PVC 3×2,5 mm² SNI/LMK"
+  },
+  {
+    "code": "TR.B.M37",
+    "kind": "bahan",
+    "name": "Pipa conduit 20 mm",
+    "unit": "m'",
+    "legacyId": "M37",
+    "ref": "TR-DB-2027.1-OFFLINE · M.37 · Pipa pelindung kabel high impact PVC conduit Ø 20 mm"
+  },
+  {
+    "code": "TR.B.M38",
+    "kind": "bahan",
+    "name": "Lampu LED panel 18 W",
+    "unit": "unit",
+    "legacyId": "M38",
+    "ref": "TR-DB-2027.1-OFFLINE · M.38 · Armatur lampu downlight/panel LED 18 Watt daylight 6500K"
+  },
+  {
+    "code": "TR.B.M39",
+    "kind": "bahan",
+    "name": "Stop kontak / saklar",
+    "unit": "unit",
+    "legacyId": "M39",
+    "ref": "TR-DB-2027.1-OFFLINE · M.39 · Saklar seri/tunggal atau stop kontak arde tanam CP"
+  },
+  {
+    "code": "TR.B.M40",
+    "kind": "bahan",
+    "name": "Profil kusen aluminium 4\"",
+    "unit": "m'",
+    "legacyId": "M40",
+    "ref": "TR-DB-2027.1-OFFLINE · M.40 · Profil kusen aluminium ekstrusi 4 inci anodized/powder coating"
+  },
+  {
+    "code": "TR.B.M41",
+    "kind": "bahan",
+    "name": "Kaca bening 6 mm",
+    "unit": "m²",
+    "legacyId": "M41",
+    "ref": "TR-DB-2027.1-OFFLINE · M.41 · Kaca lembaran float bening tebal 6 mm SNI"
+  },
+  {
+    "code": "TR.B.M42",
+    "kind": "bahan",
+    "name": "Daun pintu engineering door",
+    "unit": "unit",
+    "legacyId": "M42",
+    "ref": "TR-DB-2027.1-OFFLINE · M.42 · Daun pintu solid engineering core fin. HPL ukuran 90×210 cm"
+  },
+  {
+    "code": "TR.B.M43",
+    "kind": "bahan",
+    "name": "Paving block K-300 t=6 cm",
+    "unit": "m²",
+    "legacyId": "M43",
+    "ref": "TR-DB-2027.1-OFFLINE · M.43 · Bata beton terkunci mutu K-300 tebal 6 cm natural"
+  },
+  {
+    "code": "TR.B.M44",
+    "kind": "bahan",
+    "name": "Tanah urug",
+    "unit": "m³",
+    "legacyId": "M44",
+    "ref": "TR-DB-2027.1-OFFLINE · M.44 · Tanah urug pilihan bebas humus untuk peninggian peil"
+  },
+  {
+    "code": "TR.B.M45",
+    "kind": "bahan",
+    "name": "Seng gelombang BJLS 20",
+    "unit": "lbr",
+    "legacyId": "M45",
+    "ref": "TR-DB-2027.1-OFFLINE · M.45 · Seng gelombang galvanis BJLS 20 pagar proyek ukuran 80×180 cm"
+  },
+  {
+    "code": "TR.B.M46",
+    "kind": "bahan",
+    "name": "Kayu dolken D 8–10 cm",
+    "unit": "btg",
+    "legacyId": "M46",
+    "ref": "TR-DB-2027.1-OFFLINE · M.46 · Kayu dolken galam/gelam Ø 8–10 cm panjang 4 m"
+  },
+  {
+    "code": "TR.B.M47",
+    "kind": "bahan",
+    "name": "Unit AC split 1 PK inverter",
+    "unit": "unit",
+    "legacyId": "M47",
+    "ref": "TR-DB-2027.1-OFFLINE · M.47 · Unit AC wall mounted split inverter 9.000 BTU/h R32 hemat energi"
+  },
+  {
+    "code": "TR.B.M48",
+    "kind": "bahan",
+    "name": "Pipa refrigerant + insulasi",
+    "unit": "m'",
+    "legacyId": "M48",
+    "ref": "TR-DB-2027.1-OFFLINE · M.48 · Pipa tembaga AC set 1/4\"+3/8\" ASTM B280 + armaflex"
+  },
+  {
+    "code": "TR.B.M49",
+    "kind": "bahan",
+    "name": "Aksesoris / fitting / sekrup",
+    "unit": "set",
+    "legacyId": "M49",
+    "ref": "TR-DB-2027.1-OFFLINE · M.49 · Material bantu sambungan, fitting, lem, sekrup & sealant"
+  },
+  {
+    "code": "TR.B.M50",
+    "kind": "bahan",
+    "name": "Kran air 1/2\"",
+    "unit": "unit",
+    "legacyId": "M50",
+    "ref": "TR-DB-2027.1-OFFLINE · M.50 · Kran tembok kuningan lapis krom Ø 1/2 inci"
+  },
+  {
+    "code": "TR.B.M51",
+    "kind": "bahan",
+    "name": "Floor drain stainless",
+    "unit": "unit",
+    "legacyId": "M51",
+    "ref": "TR-DB-2027.1-OFFLINE · M.51 · Saringan air lantai stainless steel SUS 304 anti-bau"
+  },
+  {
+    "code": "TR.B.M52",
+    "kind": "bahan",
+    "name": "Kunci tanam + engsel",
+    "unit": "set",
+    "legacyId": "M52",
+    "ref": "TR-DB-2027.1-OFFLINE · M.52 · Lever handle mortise lock cylinder + 3 bh engsel stainless 4\""
+  },
+  {
+    "code": "TR.B.M53",
+    "kind": "bahan",
+    "name": "Batu belah / batu kali 15/20 cm",
+    "unit": "m³",
+    "legacyId": "M53",
+    "ref": "TR-DB-2027.1-OFFLINE · M.53 · Batu belah gunung keras hitam untuk pondasi & talud"
+  },
+  {
+    "code": "TR.B.M54",
+    "kind": "bahan",
+    "name": "Sirtu padat / agregat kelas B",
+    "unit": "m³",
+    "legacyId": "M54",
+    "ref": "TR-DB-2027.1-OFFLINE · M.54 · Pasir batu lapis pondasi bawah jalan & halaman"
+  },
+  {
+    "code": "TR.B.M55",
+    "kind": "bahan",
+    "name": "Agregat lapis pondasi kelas A",
+    "unit": "m³",
+    "legacyId": "M55",
+    "ref": "TR-DB-2027.1-OFFLINE · M.55 · Batu pecah bergradasi lapis pondasi atas jalan"
+  },
+  {
+    "code": "TR.B.M56",
+    "kind": "bahan",
+    "name": "Beton ready mix fc' 10 MPa (B0/Lantai Kerja)",
+    "unit": "m³",
+    "legacyId": "M56",
+    "ref": "TR-DB-2027.1-OFFLINE · M.56 · Beton siap pakai mutu rendah lantai kerja & screed tebal"
+  },
+  {
+    "code": "TR.B.M57",
+    "kind": "bahan",
+    "name": "Beton ready mix fc' 21,7 MPa (K-250)",
+    "unit": "m³",
+    "legacyId": "M57",
+    "ref": "TR-DB-2027.1-OFFLINE · M.57 · Beton siap pakai struktural mutu K-250 slump 12±2 cm"
+  },
+  {
+    "code": "TR.B.M58",
+    "kind": "bahan",
+    "name": "Beton ready mix fc' 30 MPa (K-350)",
+    "unit": "m³",
+    "legacyId": "M58",
+    "ref": "TR-DB-2027.1-OFFLINE · M.58 · Beton siap pakai mutu tinggi K-350 bore pile, aula & jalan"
+  },
+  {
+    "code": "TR.B.M59",
+    "kind": "bahan",
+    "name": "Besi beton polos BjTP 280",
+    "unit": "kg",
+    "legacyId": "M59",
+    "ref": "TR-DB-2027.1-OFFLINE · M.59 · Baja tulangan beton polos BjTP 280 sengkang/begel SNI 2052"
+  },
+  {
+    "code": "TR.B.M60",
+    "kind": "bahan",
+    "name": "Wiremesh baja las M8",
+    "unit": "kg",
+    "legacyId": "M60",
+    "ref": "TR-DB-2027.1-OFFLINE · M.60 · Jaringan kawat baja las M8 ukuran lembar 2,1×5,4 m (61,3 kg/lbr)"
+  },
+  {
+    "code": "TR.B.M61",
+    "kind": "bahan",
+    "name": "Multiplek phenolic film 12 mm",
+    "unit": "lbr",
+    "legacyId": "M61",
+    "ref": "TR-DB-2027.1-OFFLINE · M.61 · Phenolic film-faced plywood bekisting beton ekspose/berulang"
+  },
+  {
+    "code": "TR.B.M62",
+    "kind": "bahan",
+    "name": "Kayu balok meranti 8/12",
+    "unit": "m³",
+    "legacyId": "M62",
+    "ref": "TR-DB-2027.1-OFFLINE · M.62 · Kayu balok penyangga perancah & kusen kayu"
+  },
+  {
+    "code": "TR.B.M63",
+    "kind": "bahan",
+    "name": "Baja profil WF / IWF SS400",
+    "unit": "kg",
+    "legacyId": "M63",
+    "ref": "TR-DB-2027.1-OFFLINE · M.63 · Baja profil Wide Flange JIS G3101 SS400 / Bj 37 kuda-kuda & kolom"
+  },
+  {
+    "code": "TR.B.M64",
+    "kind": "bahan",
+    "name": "Baja profil kanal CNP / Lipped Channel",
+    "unit": "kg",
+    "legacyId": "M64",
+    "ref": "TR-DB-2027.1-OFFLINE · M.64 · Profil gording baja CNP 125/150 SS400"
+  },
+  {
+    "code": "TR.B.M65",
+    "kind": "bahan",
+    "name": "Pelat baja sambung & stiffener",
+    "unit": "kg",
+    "legacyId": "M65",
+    "ref": "TR-DB-2027.1-OFFLINE · M.65 · Pelat baja hitam SS400 tebal 8–16 mm end-plate & gusset"
+  },
+  {
+    "code": "TR.B.M66",
+    "kind": "bahan",
+    "name": "Baut mutu tinggi HTB A325 + mur ring",
+    "unit": "bh",
+    "legacyId": "M66",
+    "ref": "TR-DB-2027.1-OFFLINE · M.66 · High Tension Bolt ASTM A325 M16/M20 lengkap mur & washer"
+  },
+  {
+    "code": "TR.B.M67",
+    "kind": "bahan",
+    "name": "Angkur baut baja M22 L=60 cm",
+    "unit": "bh",
+    "legacyId": "M67",
+    "ref": "TR-DB-2027.1-OFFLINE · M.67 · Anchor bolt baja ulir M22 lengkap double nut & washer"
+  },
+  {
+    "code": "TR.B.M68",
+    "kind": "bahan",
+    "name": "Kawat las listrik E7016/E6013",
+    "unit": "kg",
+    "legacyId": "M68",
+    "ref": "TR-DB-2027.1-OFFLINE · M.68 · Elektroda las busur listrik konstruksi baja struktural"
+  },
+  {
+    "code": "TR.B.M69",
+    "kind": "bahan",
+    "name": "Cat dasar besi zinc chromate",
+    "unit": "kg",
+    "legacyId": "M69",
+    "ref": "TR-DB-2027.1-OFFLINE · M.69 · Primer anti-karat struktur baja zinc chromate alkyd"
+  },
+  {
+    "code": "TR.B.M70",
+    "kind": "bahan",
+    "name": "Cat finish besi synthetic enamel",
+    "unit": "kg",
+    "legacyId": "M70",
+    "ref": "TR-DB-2027.1-OFFLINE · M.70 · Cat akhir permukaan baja & pagar besi gloss/semi-gloss"
+  },
+  {
+    "code": "TR.B.M71",
+    "kind": "bahan",
+    "name": "Bata merah press bakar",
+    "unit": "bh",
+    "legacyId": "M71",
+    "ref": "TR-DB-2027.1-OFFLINE · M.71 · Bata merah pejal tanah liat bakar lokal Lampung ukuran 20×10×5 cm"
+  },
+  {
+    "code": "TR.B.M72",
+    "kind": "bahan",
+    "name": "Granit 60×60 unpolished / matte",
+    "unit": "m²",
+    "legacyId": "M72",
+    "ref": "TR-DB-2027.1-OFFLINE · M.72 · Homogeneous tile 60×60 cm permukaan anti-slip koridor/selasar"
+  },
+  {
+    "code": "TR.B.M73",
+    "kind": "bahan",
+    "name": "Keramik lantai 40×40",
+    "unit": "m²",
+    "legacyId": "M73",
+    "ref": "TR-DB-2027.1-OFFLINE · M.73 · Keramik lantai ruang utilitas/gudang/kamar asrama ekonomis KW1"
+  },
+  {
+    "code": "TR.B.M74",
+    "kind": "bahan",
+    "name": "Step nosing granit 10×60",
+    "unit": "bh",
+    "legacyId": "M74",
+    "ref": "TR-DB-2027.1-OFFLINE · M.74 · Granit alur anti-licin hidung anak tangga 10×60 cm"
+  },
+  {
+    "code": "TR.B.M75",
+    "kind": "bahan",
+    "name": "Kalsiboard / papan silikat 6 mm",
+    "unit": "lbr",
+    "legacyId": "M75",
+    "ref": "TR-DB-2027.1-OFFLINE · M.75 · Papan kalsium silikat bebas asbes tahan lembab KM & tritisan"
+  },
+  {
+    "code": "TR.B.M76",
+    "kind": "bahan",
+    "name": "Panel plafon akustik 60×120 cm",
+    "unit": "lbr",
+    "legacyId": "M76",
+    "ref": "TR-DB-2027.1-OFFLINE · M.76 · Acoustic mineral fiber tile 15 mm NRC≥0.55 aula & ruang rapat"
+  },
+  {
+    "code": "TR.B.M77",
+    "kind": "bahan",
+    "name": "Rangka main tee & cross tee akustik",
+    "unit": "m'",
+    "legacyId": "M77",
+    "ref": "TR-DB-2027.1-OFFLINE · M.77 · Sistem rangka exposed grid T-bar galvanis putih"
+  },
+  {
+    "code": "TR.B.M78",
+    "kind": "bahan",
+    "name": "Plafon PVC 8 mm motif kayu",
+    "unit": "m²",
+    "legacyId": "M78",
+    "ref": "TR-DB-2027.1-OFFLINE · M.78 · Lembaran plafon PVC tahan rayap & lembab selasar/tritisan"
+  },
+  {
+    "code": "TR.B.M79",
+    "kind": "bahan",
+    "name": "Panel Aluminium Composite (ACP) 4 mm PVDF",
+    "unit": "m²",
+    "legacyId": "M79",
+    "ref": "TR-DB-2027.1-OFFLINE · M.79 · Lembaran ACP tebal 4 mm coating PVDF 0.30 eksterior fasad"
+  },
+  {
+    "code": "TR.B.M80",
+    "kind": "bahan",
+    "name": "Rangka hollow besi galvanis 40×40×1,2 mm",
+    "unit": "m'",
+    "legacyId": "M80",
+    "ref": "TR-DB-2027.1-OFFLINE · M.80 · Besi hollow galvanis rangka ACP, pagar & railing tangga"
+  },
+  {
+    "code": "TR.B.M81",
+    "kind": "bahan",
+    "name": "Pipa stainless steel SUS 304 Ø 2\"",
+    "unit": "m'",
+    "legacyId": "M81",
+    "ref": "TR-DB-2027.1-OFFLINE · M.81 · Handrail tangga & ramp disabilitas stainless hairline"
+  },
+  {
+    "code": "TR.B.M82",
+    "kind": "bahan",
+    "name": "Kaca tempered 10 mm",
+    "unit": "m²",
+    "legacyId": "M82",
+    "ref": "TR-DB-2027.1-OFFLINE · M.82 · Kaca pengaman tempered bening tebal 10 mm pintu utama & lobi"
+  },
+  {
+    "code": "TR.B.M83",
+    "kind": "bahan",
+    "name": "Kaca stopsol / reflektif 8 mm",
+    "unit": "m²",
+    "legacyId": "M83",
+    "ref": "TR-DB-2027.1-OFFLINE · M.83 · Kaca penolak panas fasad gedung administrasi tebal 8 mm"
+  },
+  {
+    "code": "TR.B.M84",
+    "kind": "bahan",
+    "name": "Pintu besi tahan api (Fire Door) + panic bar",
+    "unit": "unit",
+    "legacyId": "M84",
+    "ref": "TR-DB-2027.1-OFFLINE · M.84 · Pintu darurat baja fire-rated 2 jam ukuran 100×215 cm lengkap panic exit"
+  },
+  {
+    "code": "TR.B.M85",
+    "kind": "bahan",
+    "name": "Pintu UPVC kamar mandi lengkap",
+    "unit": "unit",
+    "legacyId": "M85",
+    "ref": "TR-DB-2027.1-OFFLINE · M.85 · Set kusen + daun pintu UPVC tahan air ukuran 80×210 cm + handle"
+  },
+  {
+    "code": "TR.B.M86",
+    "kind": "bahan",
+    "name": "Floor hinge + patch fitting set",
+    "unit": "set",
+    "legacyId": "M86",
+    "ref": "TR-DB-2027.1-OFFLINE · M.86 · Engsel tanam lantai pintu kaca tempered Dorma/setara"
+  },
+  {
+    "code": "TR.B.M87",
+    "kind": "bahan",
+    "name": "Atap spandek zincalume t=0,45 mm",
+    "unit": "m²",
+    "legacyId": "M87",
+    "ref": "TR-DB-2027.1-OFFLINE · M.87 · Penutup atap gelombang galvalum AZ150 tebal 0,45 mm bentang aula"
+  },
+  {
+    "code": "TR.B.M88",
+    "kind": "bahan",
+    "name": "Insulasi atap aluminium foil + glasswool",
+    "unit": "m²",
+    "legacyId": "M88",
+    "ref": "TR-DB-2027.1-OFFLINE · M.88 · Peredam panas & suara atap aula bubble/glasswool + wiremesh"
+  },
+  {
+    "code": "TR.B.M89",
+    "kind": "bahan",
+    "name": "Nok / bubungan & flashing zincalume",
+    "unit": "m'",
+    "legacyId": "M89",
+    "ref": "TR-DB-2027.1-OFFLINE · M.89 · Penutup bubungan atap & flashing dinding galvalum t=0,45 mm"
+  },
+  {
+    "code": "TR.B.M90",
+    "kind": "bahan",
+    "name": "Waterproofing coating acrylic 2 komponen",
+    "unit": "kg",
+    "legacyId": "M90",
+    "ref": "TR-DB-2027.1-OFFLINE · M.90 · Pelapis kedap air semen-polimer lantai kamar mandi & talang"
+  },
+  {
+    "code": "TR.B.M91",
+    "kind": "bahan",
+    "name": "Pipa PVC AW 1/2\"",
+    "unit": "m'",
+    "legacyId": "M91",
+    "ref": "TR-DB-2027.1-OFFLINE · M.91 · Pipa distribusi air bersih cabang sanitair Ø 1/2 inci"
+  },
+  {
+    "code": "TR.B.M92",
+    "kind": "bahan",
+    "name": "Pipa PVC AW 1\"",
+    "unit": "m'",
+    "legacyId": "M92",
+    "ref": "TR-DB-2027.1-OFFLINE · M.92 · Pipa distribusi utama air bersih gedung Ø 1 inci"
+  },
+  {
+    "code": "TR.B.M93",
+    "kind": "bahan",
+    "name": "Pipa PVC AW 2\"",
+    "unit": "m'",
+    "legacyId": "M93",
+    "ref": "TR-DB-2027.1-OFFLINE · M.93 · Pipa header & riser air bersih kawasan Ø 2 inci"
+  },
+  {
+    "code": "TR.B.M94",
+    "kind": "bahan",
+    "name": "Pipa PVC D 3\"",
+    "unit": "m'",
+    "legacyId": "M94",
+    "ref": "TR-DB-2027.1-OFFLINE · M.94 · Pipa air bekas wastafel & floor drain Ø 3 inci"
+  },
+  {
+    "code": "TR.B.M95",
+    "kind": "bahan",
+    "name": "Pipa PPR PN-10 Ø 32 mm",
+    "unit": "m'",
+    "legacyId": "M95",
+    "ref": "TR-DB-2027.1-OFFLINE · M.95 · Pipa Polypropylene Random higienis distribusi air bersih asrama"
+  },
+  {
+    "code": "TR.B.M96",
+    "kind": "bahan",
+    "name": "Kloset jongkok porselen",
+    "unit": "unit",
+    "legacyId": "M96",
+    "ref": "TR-DB-2027.1-OFFLINE · M.96 · Kloset jongkok keramik porselen putih standar asrama"
+  },
+  {
+    "code": "TR.B.M97",
+    "kind": "bahan",
+    "name": "Urinoir porselen + flush valve",
+    "unit": "unit",
+    "legacyId": "M97",
+    "ref": "TR-DB-2027.1-OFFLINE · M.97 · Urinoir dinding keramik lengkap kran tekan & sekat"
+  },
+  {
+    "code": "TR.B.M98",
+    "kind": "bahan",
+    "name": "Tangki air FRP / Stainless 5.000 L",
+    "unit": "unit",
+    "legacyId": "M98",
+    "ref": "TR-DB-2027.1-OFFLINE · M.98 · Roof tank penampung air bersih kapasitas 5 m³ lengkap pelampung"
+  },
+  {
+    "code": "TR.B.M99",
+    "kind": "bahan",
+    "name": "IPAL Biofilter aerob-anaerob 15 m³",
+    "unit": "unit",
+    "legacyId": "M99",
+    "ref": "TR-DB-2027.1-OFFLINE · M.99 · Instalasi Pengolahan Air Limbah komunal asrama baku mutu LHK"
+  },
+  {
+    "code": "TR.B.M100",
+    "kind": "bahan",
+    "name": "Kabel feeder NYY 4×16 mm²",
+    "unit": "m'",
+    "legacyId": "M100",
+    "ref": "TR-DB-2027.1-OFFLINE · M.100 · Kabel tenaga bawah tanah/tray tembaga NYY 4×16 mm²"
+  },
+  {
+    "code": "TR.B.M101",
+    "kind": "bahan",
+    "name": "Kabel feeder NYFGbY 4×35 mm²",
+    "unit": "m'",
+    "legacyId": "M101",
+    "ref": "TR-DB-2027.1-OFFLINE · M.101 · Kabel tanah berperisai baja utama antar gedung 4×35 mm²"
+  },
+  {
+    "code": "TR.B.M102",
+    "kind": "bahan",
+    "name": "Kabel NYM 2×1,5 mm²",
+    "unit": "m'",
+    "legacyId": "M102",
+    "ref": "TR-DB-2027.1-OFFLINE · M.102 · Kabel instalasi penerangan & saklar 2×1,5 mm² SNI"
+  },
+  {
+    "code": "TR.B.M103",
+    "kind": "bahan",
+    "name": "Kabel tahan api FRC 2×1,5 mm²",
+    "unit": "m'",
+    "legacyId": "M103",
+    "ref": "TR-DB-2027.1-OFFLINE · M.103 · Fire Resistant Cable instalasi detektor & sirine fire alarm"
+  },
+  {
+    "code": "TR.B.M104",
+    "kind": "bahan",
+    "name": "Lampu LED batten / TL 2×18 W",
+    "unit": "unit",
+    "legacyId": "M104",
+    "ref": "TR-DB-2027.1-OFFLINE · M.104 · Armatur lampu LED louvre/balk 36W ruang kelas & administrasi"
+  },
+  {
+    "code": "TR.B.M105",
+    "kind": "bahan",
+    "name": "Lampu Highbay LED Industrial 150 W",
+    "unit": "unit",
+    "legacyId": "M105",
+    "ref": "TR-DB-2027.1-OFFLINE · M.105 · Lampu gantung bentang tinggi aula serbaguna IP65 150 Watt"
+  },
+  {
+    "code": "TR.B.M106",
+    "kind": "bahan",
+    "name": "Lampu PJU LED 60 W + tiang oktagonal 7 m",
+    "unit": "unit",
+    "legacyId": "M106",
+    "ref": "TR-DB-2027.1-OFFLINE · M.106 · Lampu penerangan jalan kawasan sekolah lengkap tiang galvanis & angkur"
+  },
+  {
+    "code": "TR.B.M107",
+    "kind": "bahan",
+    "name": "Unit AC Cassette 4 PK Inverter",
+    "unit": "unit",
+    "legacyId": "M107",
+    "ref": "TR-DB-2027.1-OFFLINE · M.107 · Unit AC ceiling cassette 36.000 BTU/h ruang rapat utama & aula"
+  },
+  {
+    "code": "TR.B.M108",
+    "kind": "bahan",
+    "name": "Pipa baja hitam Black Steel Sch.40 Ø 4\"",
+    "unit": "m'",
+    "legacyId": "M108",
+    "ref": "TR-DB-2027.1-OFFLINE · M.108 · Pipa jaringan utama pemadam kebakaran hydrant ASTM A53 Sch.40"
+  },
+  {
+    "code": "TR.B.M109",
+    "kind": "bahan",
+    "name": "Pipa baja hitam Black Steel Sch.40 Ø 2,5\"",
+    "unit": "m'",
+    "legacyId": "M109",
+    "ref": "TR-DB-2027.1-OFFLINE · M.109 · Pipa cabang tegak hydrant gedung Sch.40 Ø 2,5 inci"
+  },
+  {
+    "code": "TR.B.M110",
+    "kind": "bahan",
+    "name": "Box Hydrant Indoor Tipe B lengkap",
+    "unit": "unit",
+    "legacyId": "M110",
+    "ref": "TR-DB-2027.1-OFFLINE · M.110 · Indoor hydrant box plat 1,2 mm + fire hose 1,5\"×30m + nozzle + valve"
+  },
+  {
+    "code": "TR.B.M111",
+    "kind": "bahan",
+    "name": "Hydrant Pillar Two-Way + Box Outdoor",
+    "unit": "unit",
+    "legacyId": "M111",
+    "ref": "TR-DB-2027.1-OFFLINE · M.111 · Pilar hidran halaman 2 keluaran Machino 2,5\" + outdoor hose box"
+  },
+  {
+    "code": "TR.B.M112",
+    "kind": "bahan",
+    "name": "Detektor asap/panas (Smoke/Heat Detector)",
+    "unit": "unit",
+    "legacyId": "M112",
+    "ref": "TR-DB-2027.1-OFFLINE · M.112 · Photoelectric smoke detector / rate-of-rise heat detector addressable"
+  },
+  {
+    "code": "TR.B.M113",
+    "kind": "bahan",
+    "name": "APAR Dry Chemical Powder 6 kg",
+    "unit": "unit",
+    "legacyId": "M113",
+    "ref": "TR-DB-2027.1-OFFLINE · M.113 · Alat Pemadam Api Ringan serbuk kimia ABC 6 kg bersertifikat Damkar"
+  },
+  {
+    "code": "TR.B.M114",
+    "kind": "bahan",
+    "name": "Paving block K-350 t=8 cm",
+    "unit": "m²",
+    "legacyId": "M114",
+    "ref": "TR-DB-2027.1-OFFLINE · M.114 · Paving block mutu tinggi K-350 tebal 8 cm jalan lingkungan & bus"
+  },
+  {
+    "code": "TR.B.M115",
+    "kind": "bahan",
+    "name": "Kanstin beton pracetak 15×25×40 cm",
+    "unit": "bh",
+    "legacyId": "M115",
+    "ref": "TR-DB-2027.1-OFFLINE · M.115 · Kanstin pembatas jalan & trotoar beton pracetak K-300"
+  },
+  {
+    "code": "TR.B.M116",
+    "kind": "bahan",
+    "name": "Saluran pracetak U-Ditch 40×60×120 cm",
+    "unit": "bh",
+    "legacyId": "M116",
+    "ref": "TR-DB-2027.1-OFFLINE · M.116 · Beton pracetak saluran drainase K-350 ukuran 400×600×1200 mm"
+  },
+  {
+    "code": "TR.B.M117",
+    "kind": "bahan",
+    "name": "Tutup Cover U-Ditch 40 cm Heavy Duty",
+    "unit": "bh",
+    "legacyId": "M117",
+    "ref": "TR-DB-2027.1-OFFLINE · M.117 · Tutup saluran beton pracetak K-350 tahan beban kendaraan"
+  },
+  {
+    "code": "TR.B.M118",
+    "kind": "bahan",
+    "name": "Buis beton bertulang Ø 80 cm L=50 cm",
+    "unit": "bh",
+    "legacyId": "M118",
+    "ref": "TR-DB-2027.1-OFFLINE · M.118 · Cincin sumur resapan air hujan beton pracetak Ø 80 cm"
+  },
+  {
+    "code": "TR.B.M119",
+    "kind": "bahan",
+    "name": "Pagar BRC Hot Dip Galvanis t=190 cm",
+    "unit": "lbr",
+    "legacyId": "M119",
+    "ref": "TR-DB-2027.1-OFFLINE · M.119 · Panel pagar BRC Ø 6 mm lebar 240 cm tinggi 190 cm + tiang & klem"
+  },
+  {
+    "code": "TR.B.M120",
+    "kind": "bahan",
+    "name": "Rumput gajah mini (Axonopus)",
+    "unit": "m²",
+    "legacyId": "M120",
+    "ref": "TR-DB-2027.1-OFFLINE · M.120 · Lempengan rumput gajah mini hijau segar penutup taman"
+  },
+  {
+    "code": "TR.B.M121",
+    "kind": "bahan",
+    "name": "Pohon peneduh Ketapang Kencana / Tabebuya t=2,5 m",
+    "unit": "btg",
+    "legacyId": "M121",
+    "ref": "TR-DB-2027.1-OFFLINE · M.121 · Bibit pohon peneduh kawasan tinggi ≥2,5 m Ø batang ≥5 cm"
+  },
+  {
+    "code": "TR.B.M122",
+    "kind": "bahan",
+    "name": "Tanah subur (Topsoil) + pupuk kandang",
+    "unit": "m³",
+    "legacyId": "M122",
+    "ref": "TR-DB-2027.1-OFFLINE · M.122 · Media tanam campuran tanah pucuk subur & kompos matang"
+  },
+  {
+    "code": "TR.A.E01",
+    "kind": "alat",
+    "name": "Concrete pump",
+    "unit": "jam",
+    "legacyId": "E01",
+    "ref": "TR-DB-2027.1-OFFLINE · E.01 · Pompa beton long-boom / standar pengecoran gedung bertingkat"
+  },
+  {
+    "code": "TR.A.E02",
+    "kind": "alat",
+    "name": "Concrete vibrator",
+    "unit": "jam",
+    "legacyId": "E02",
+    "ref": "TR-DB-2027.1-OFFLINE · E.02 · Jarum penggetar pemadat pengecoran beton"
+  },
+  {
+    "code": "TR.A.E03",
+    "kind": "alat",
+    "name": "Stamper",
+    "unit": "jam",
+    "legacyId": "E03",
+    "ref": "TR-DB-2027.1-OFFLINE · E.03 · Tamping rammer / plate compactor pemadat urugan tanah & paving"
+  },
+  {
+    "code": "TR.A.E05",
+    "kind": "alat",
+    "name": "Dump truck 5 m³",
+    "unit": "jam",
+    "legacyId": "E05",
+    "ref": "TR-DB-2027.1-OFFLINE · E.05 · Truk jungkit kapasitas 5–6 m³ pengangkut tanah galian"
+  },
+  {
+    "code": "TR.A.E06",
+    "kind": "alat",
+    "name": "Scaffolding (sewa)",
+    "unit": "set-hr",
+    "legacyId": "E06",
+    "ref": "TR-DB-2027.1-OFFLINE · E.06 · Sewa perancah pipa baja main frame + cross brace + joint pin"
+  },
+  {
+    "code": "TR.A.E07",
+    "kind": "alat",
+    "name": "Bar cutter & bender",
+    "unit": "jam",
+    "legacyId": "E07",
+    "ref": "TR-DB-2027.1-OFFLINE · E.07 · Mesin potong & tekuk tulangan baja elektrik"
+  },
+  {
+    "code": "TR.A.E08",
+    "kind": "alat",
+    "name": "Molen 0,35 m³",
+    "unit": "jam",
+    "legacyId": "E08",
+    "ref": "TR-DB-2027.1-OFFLINE · E.08 · Concrete mixer kapasitas aduk 0,35 m³"
+  },
+  {
+    "code": "TR.A.E09",
+    "kind": "alat",
+    "name": "Excavator 0,8 m³",
+    "unit": "jam",
+    "legacyId": "E09",
+    "ref": "TR-DB-2027.1-OFFLINE · E.09 · Hydraulic excavator bucket 0,8 m³ galian tanah & saluran"
+  },
+  {
+    "code": "TR.A.E10",
+    "kind": "alat",
+    "name": "Vibratory roller 8 ton",
+    "unit": "jam",
+    "legacyId": "E10",
+    "ref": "TR-DB-2027.1-OFFLINE · E.10 · Mesin gilas getar pemadatan badan jalan & lapangan kawasan"
+  },
+  {
+    "code": "TR.A.E11",
+    "kind": "alat",
+    "name": "Mesin bor tiang (Mini Crane Bore Pile)",
+    "unit": "jam",
+    "legacyId": "E11",
+    "ref": "TR-DB-2027.1-OFFLINE · E.11 · Mesin bor pondasi tiang bor Ø 30–60 cm lengkap pipa tremie"
+  },
+  {
+    "code": "TR.A.E12",
+    "kind": "alat",
+    "name": "Mobile crane 15 ton",
+    "unit": "jam",
+    "legacyId": "E12",
+    "ref": "TR-DB-2027.1-OFFLINE · E.12 · Crane angkat ereksi kuda-kuda baja WF & material berat"
+  },
+  {
+    "code": "TR.A.E13",
+    "kind": "alat",
+    "name": "Mesin las listrik 250 A",
+    "unit": "jam",
+    "legacyId": "E13",
+    "ref": "TR-DB-2027.1-OFFLINE · E.13 · Trafo/inverter las listrik sambungan baja & pipa hydrant"
+  },
+  {
+    "code": "TR.A.E14",
+    "kind": "alat",
+    "name": "Theodolite / Total Station",
+    "unit": "hari",
+    "legacyId": "E14",
+    "ref": "TR-DB-2027.1-OFFLINE · E.14 · Alat ukur optik/elektronik stake-out as bangunan & elevasi"
+  },
+  {
+    "code": "TR.A.E15",
+    "kind": "alat",
+    "name": "Genset kerja proyek 25 kVA",
+    "unit": "jam",
+    "legacyId": "E15",
+    "ref": "TR-DB-2027.1-OFFLINE · E.15 · Generator set catu daya peralatan las & kerja lapangan"
+  },
+  {
+    "code": "TR.A.E16",
+    "kind": "alat",
+    "name": "Water tanker 4.000 L",
+    "unit": "jam",
+    "legacyId": "E16",
+    "ref": "TR-DB-2027.1-OFFLINE · E.16 · Truk tangki penyiram pemadatan jalan & perawatan tanaman"
+  }
+]

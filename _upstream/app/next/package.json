@@ -1,0 +1,39 @@
+{
+  "name": "nextjs-postgresql-template",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint .",
+    "typecheck": "tsc --noEmit",
+    "test:domain": "node tools/run-domain-tests.mjs",
+    "test:desktop": "node --test tests/desktop-contract.test.mjs",
+    "test:r2": "node tests/run-report-group.mjs tests/r2/match.test.ts && node tests/run-report-group.mjs tests/r2/fixture.test.ts && node tests/run-report-group.mjs tests/r2/pilot.test.ts && node tests/run-report-group.mjs tests/r2/entry.test.ts && node tests/run-report-group.mjs tests/r2/transaction.test.ts && node tests/run-report-group.mjs tests/r2/catalog-panel.test.ts && node tests/run-report-group.mjs tests/r2/qa-entry.test.ts && node tests/run-report-group.mjs tests/r2/qa-ui.test.ts && node tests/run-report-group.mjs tests/r2/qa-perf.test.ts && node tests/run-report-group.mjs tests/r2/qa-p04.test.ts && node tests/run-report-group.mjs tests/r2/qa-e2e.test.ts && node tools/qa/run-p1p2.mjs && node --test tests/n3-parity.test.mjs tests/wiring-l91.test.mjs tests/excel-save-pick.test.mjs tests/export-print-l96.test.mjs tests/legacy-unification-l95.test.mjs tests/lint-compute-l113.test.mjs tests/print-l6-a15.test.mjs",
+    "test:lisensi": "node tests/run-report-group.mjs tests/license/format.test.ts && node tests/run-report-group.mjs tests/license/trial.test.ts && node tests/run-report-group.mjs tests/license/service.test.ts && node tests/run-report-group.mjs tests/license/offline.test.ts && node tests/run-report-group.mjs tests/license/wiring.test.ts",
+    "test:qa": "node tests/run-report-group.mjs tests/r2/qa-entry.test.ts && node tests/run-report-group.mjs tests/r2/qa-ui.test.ts && node tests/run-report-group.mjs tests/r2/qa-perf.test.ts && node tests/run-report-group.mjs tests/r2/qa-p04.test.ts && node tests/run-report-group.mjs tests/r2/qa-e2e.test.ts && node tools/qa/run-p1p2.mjs",
+    "check:r2": "npm run typecheck && npm run lint && npm run test:domain && npm run test:desktop && npm run test:r2",
+    "bundle:r2": "node tools/bundle-demo.mjs --split --out-dir ../studio/dist-desktop",
+    "bundle:demo": "node tools/bundle-demo.mjs",
+    "bundle:desktop": "node tools/bundle-demo.mjs --split --out-dir dist-desktop"
+  },
+  "dependencies": {
+    "lucide-react": "^1.92.0",
+    "next": "16.4.6",
+    "react": "19.2.6",
+    "react-dom": "19.2.6"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "4.1.17",
+    "@types/node": "22.19.15",
+    "@types/react": "19.2.14",
+    "@types/react-dom": "19.2.3",
+    "axe-core": "^4.14.1",
+    "esbuild": "0.25.12",
+    "eslint": "9.39.4",
+    "eslint-config-next": "16.4.6",
+    "postcss": "8.5.23",
+    "tailwindcss": "4.1.17",
+    "typescript": "5.9.3"
+  }
+}

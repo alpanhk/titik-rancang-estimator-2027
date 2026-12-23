@@ -1,0 +1,30 @@
+/* Panel analisis, tender, banding, dan server — memakai token warna dan kelas asli aplikasi. */
+.pro-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 340px), 1fr)); gap: 10px; align-items: start; }
+.pro-sec { border: 1px solid var(--line2); background: #fff; padding: 8px 10px; min-width: 0; display: flex; flex-direction: column; gap: 6px; }
+.pro-sec > h3 { font-weight: 700; display: flex; align-items: center; gap: 6px; }
+.pro-sec > p, .pro-note { color: var(--muted); line-height: 1.45; }
+.pro-scroll { overflow: auto; max-width: 100%; }
+.pro-scroll.tall { max-height: 62vh; }
+.pro-num { width: 78px; height: 22px; padding: 0 5px; border: 1px solid #b7c0cc; border-radius: 2px; text-align: right; font-variant-numeric: tabular-nums; background: #fffdf5; }
+.pro-num.wide { width: 140px; }
+.pro-num.err { border-color: var(--err); background: var(--err-bg); }
+.pro-txt { height: 24px; padding: 0 7px; border: 1px solid #b7c0cc; border-radius: 2px; background: #fff; min-width: 0; }
+.pro-form { display: grid; grid-template-columns: minmax(120px, 1fr) auto; gap: 5px 10px; align-items: center; }
+.pro-pair { display: inline-flex; align-items: center; gap: 4px; }
+.pro-cls { display: inline-block; min-width: 18px; text-align: center; border-radius: 2px; font-weight: 700; font-size: 10px; line-height: 16px; }
+.pro-cls.A { background: var(--acc); color: #fff; } .pro-cls.B { background: var(--acc3); color: var(--text); } .pro-cls.C { background: var(--line2); color: var(--muted); }
+.pro-bar { height: 8px; background: var(--line2); min-width: 60px; } .pro-bar i { display: block; height: 100%; background: var(--acc); } .pro-bar i.neg { background: var(--brand); }
+.pro-svg { width: 100%; height: auto; display: block; font: 10px var(--font); }
+.pro-svg text { fill: var(--muted); }
+.pro-hi { background: var(--warn-bg) !important; color: var(--warn); font-weight: 600; }
+.pro-lo { background: var(--acc2) !important; }
+.pro-miss { color: var(--muted); font-style: italic; }
+.tbl tr.pro-now td { background: var(--acc2); }
+.pro-link { text-align: left; } .pro-link:hover { color: var(--acc); text-decoration: underline; }
+.pro-key { font: 12px ui-monospace, Consolas, monospace; letter-spacing: .04em; background: var(--panel2); border: 1px solid var(--line2); padding: 4px 8px; user-select: all; overflow-wrap: anywhere; }
+.pro-acts { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
+.kpi-grid > div > small { color: var(--muted); }
+.pro-sec table.tbl td { vertical-align: middle; }
+.pan-body.pad > .pro-svg, .pan-body.pad > .pro-scroll, .pan-body.pad > .pro-grid, .pan-body.pad > .pro-sec, .pan-body.pad > .pro-acts, .pan-body.pad > .kpi-grid, .pan-body.pad > .notice { flex: none; }
+.pan-body.pad > .kpi-grid { margin-bottom: 0; }
+.pan-body.pad > .pro-svg { max-height: 230px; }

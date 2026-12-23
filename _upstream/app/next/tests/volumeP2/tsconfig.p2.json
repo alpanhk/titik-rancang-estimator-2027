@@ -1,0 +1,10 @@
+{
+  "extends": "../../tsconfig.json",
+  "include": [
+    "../../src/domain/volumeP2.ts",
+    "../../src/panels/volumeP2.tsx",
+    "./1-paste.test.ts",
+    "./2-worksheet.test.ts",
+    "./3-ui.test.tsx"
+  ]
+}

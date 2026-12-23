@@ -1,0 +1,337 @@
+{
+  "schema": 1,
+  "task": "RECOVERY_PLAN",
+  "klaim": "TIDAK_ADA_PASS_PRODUK",
+  "catatan_klaim": "Persiapan uji rollback independen. Hasil sintetis dan rencana perintah; tidak membuktikan S18/R5 dan tidak menggantikan uji Windows/installer nyata.",
+  "status_nilai": {
+    "SINTETIS_LULUS": "Invariant data/migrasi lulus harness sintetis di atas kode produk asli (bukan PASS produk).",
+    "BLOKIR_MESIN": "Butuh VM Windows terisolasi, installer bertanda tangan, dan versi N-1; belum tersedia di host ini.",
+    "MANUAL_WAJIB": "Butuh sesi GUI nyata dan/atau manusia (buka, simpan, cetak, dialog).",
+    "BELUM_DIJALANKAN": "Direncanakan, belum ada skenario otomatis maupun eksekusi.",
+    "KEPUTUSAN": "Menunggu keputusan pemilik (mis. pasangan versi N-1, kebijakan pembaruan online)."
+  },
+  "versi_acuan": {
+    "gui_kandidat_n": "5.6.0",
+    "pendamping_kandidat_n": "4.0.0",
+    "tauri": "2.13.1",
+    "skema_dasar": 6,
+    "skema_multi": 7,
+    "skema_volume": 8,
+    "kandidat_n_min_1": "BELUM_DIPUTUSKAN"
+  },
+  "baris": [
+    {
+      "id": "D01",
+      "kelas": "data-migrasi",
+      "konfigurasi": "Rincian volume bentuk lama -> tabel fleksibel -> baris lama (bolak-balik)",
+      "status": "SINTETIS_LULUS",
+      "uji_otomatis": ["D01"],
+      "uji_manual": [],
+      "bukti": "20-harness-ts.log",
+      "catatan": "Hash baris lama identik setelah bolak-balik; tabel versi saat ini idempoten."
+    },
+    {
+      "id": "D02",
+      "kelas": "data-migrasi",
+      "konfigurasi": "Bentuk campuran, versi tabel asing, baris rusak ditolak eksplisit",
+      "status": "SINTETIS_LULUS",
+      "uji_otomatis": ["D02"],
+      "uji_manual": [],
+      "bukti": "20-harness-ts.log",
+      "catatan": "Tidak boleh ada fallback diam-diam yang membuang data."
+    },
+    {
+      "id": "D03",
+      "kelas": "data-migrasi",
+      "konfigurasi": "Amplop skema 6 + data volume: dibuka dengan peringatan, disimpan skema 8, inti utuh",
+      "status": "SINTETIS_LULUS",
+      "uji_otomatis": ["D03"],
+      "uji_manual": [],
+      "bukti": "20-harness-ts.log",
+      "catatan": "Bukti migrasi maju; aplikasi lama yang menolak skema 8 diuji terpisah (I04/U03)."
+    },
+    {
+      "id": "D04",
+      "kelas": "data-migrasi",
+      "konfigurasi": "Tidak ada penurunan skema: 6/7/8 sesuai data; skema masa depan ditolak dengan nomor batas",
+      "status": "SINTETIS_LULUS",
+      "uji_otomatis": ["D04"],
+      "uji_manual": [],
+      "bukti": "20-harness-ts.log",
+      "catatan": "Menolak versi masa depan adalah perlindungan agar aplikasi lama tidak membuang data baru."
+    },
+    {
+      "id": "D05",
+      "kelas": "data-migrasi",
+      "konfigurasi": "Gerbang multi: skema 6+multi dan skema 7 tanpa multi ditolak; skema 7+multi utuh",
+      "status": "SINTETIS_LULUS",
+      "uji_otomatis": ["D05"],
+      "uji_manual": [],
+      "bukti": "20-harness-ts.log",
+      "catatan": "Node dan kunci sheet sama setelah buka."
+    },
+    {
+      "id": "D06",
+      "kelas": "data-migrasi",
+      "konfigurasi": "Impor gagal tulis: state, undo/redo, dirty/savedAt, dan payload tersimpan pulih tepat",
+      "status": "SINTETIS_LULUS",
+      "uji_otomatis": ["D06"],
+      "uji_manual": [],
+      "bukti": "20-harness-ts.log",
+      "catatan": "Kontrak P1-03; kegagalan kuota disimulasikan pada shim localStorage."
+    },
+    {
+      "id": "D07",
+      "kelas": "data-migrasi",
+      "konfigurasi": "Impor sukses: cadangan terverifikasi tertulis sebelum transaksi proyek, proyek lama tetap ada",
+      "status": "SINTETIS_LULUS",
+      "uji_otomatis": ["D07"],
+      "uji_manual": [],
+      "bukti": "20-harness-ts.log",
+      "catatan": "Cadangan berisi keadaan pra-impor dan bukan salinan pasca-impor."
+    },
+    {
+      "id": "D08",
+      "kelas": "data-migrasi",
+      "konfigurasi": "JSON terpotong atau bukan objek: ditolak tanpa mengubah state maupun simpanan",
+      "status": "SINTETIS_LULUS",
+      "uji_otomatis": ["D08"],
+      "uji_manual": [],
+      "bukti": "20-harness-ts.log",
+      "catatan": "Berkas rusak tidak boleh menimpa proyek aktif."
+    },
+    {
+      "id": "D09",
+      "kelas": "data-migrasi",
+      "konfigurasi": "Impor skema masa depan ditolak sebelum cadangan/penulisan",
+      "status": "SINTETIS_LULUS",
+      "uji_otomatis": ["D09"],
+      "uji_manual": [],
+      "bukti": "20-harness-ts.log",
+      "catatan": "Tidak ada cadangan baru untuk berkas yang ditolak validasi."
+    },
+    {
+      "id": "D10",
+      "kelas": "data-migrasi",
+      "konfigurasi": "Validasi tidak memutasi objek masukan (berkas asli utuh saat dibuka)",
+      "status": "SINTETIS_LULUS",
+      "uji_otomatis": ["D10"],
+      "uji_manual": [],
+      "bukti": "20-harness-ts.log",
+      "catatan": "Hash objek masukan sama sebelum/sesudah validateImported."
+    },
+    {
+      "id": "D11",
+      "kelas": "data-migrasi",
+      "konfigurasi": "Pemulihan draf darurat setelah crash (projectDrafts/recoverProjectDraft) ujung-ke-ujung",
+      "status": "BELUM_DIJALANKAN",
+      "uji_otomatis": [],
+      "uji_manual": [],
+      "bukti": "belum ada",
+      "catatan": "Perlu skenario browser/desktop dengan proses dimatikan paksa; belum disiapkan."
+    },
+    {
+      "id": "D12",
+      "kelas": "data-migrasi",
+      "konfigurasi": "Dua tab menulis simultan: compare-and-write atomik tanpa kehilangan data",
+      "status": "BELUM_DIJALANKAN",
+      "uji_otomatis": [],
+      "uji_manual": ["U06"],
+      "bukti": "belum ada",
+      "catatan": "P0-04 masih terbuka (baca-tulis localStorage bukan transaksi atomik)."
+    },
+    {
+      "id": "I01",
+      "kelas": "installer-rollback",
+      "konfigurasi": "Baseline bersih: installer N pada VM tersegarkan, akun standar, sentinel data",
+      "status": "BLOKIR_MESIN",
+      "uji_otomatis": [],
+      "uji_manual": ["U01"],
+      "perintah": [
+        "$env:TR_INSTALLER_TEST_MACHINE='1'; ./installer/test-scenarios.ps1 -Scenario clean -InstallerPath <setup-N>.exe -IAmIsolatedTestMachine -ProofDir $bukti"
+      ],
+      "bukti": "vm/scenario-clean-proof.json + hash installer",
+      "catatan": "Prasyarat untuk semua skenario rollback."
+    },
+    {
+      "id": "I02",
+      "kelas": "installer-rollback",
+      "konfigurasi": "Upgrade aplikasi N-1 -> N dengan data sentinel dan proyek fixture",
+      "status": "BLOKIR_MESIN",
+      "uji_otomatis": [],
+      "uji_manual": ["U04"],
+      "perintah": [
+        "$p = Start-Process -Wait -PassThru -FilePath '<setup-N-1>.exe' -ArgumentList '/S'; $p.ExitCode",
+        "$p = Start-Process -Wait -PassThru -FilePath '<setup-N>.exe' -ArgumentList '/S'; $p.ExitCode",
+        "Get-ItemProperty 'HKCU:\\Software\\Microsoft\\Windows\\CurrentVersion\\Uninstall\\*' | Select-Object DisplayName, DisplayVersion"
+      ],
+      "bukti": "vm/I02-upgrade/ (exit code, entri uninstall tunggal, hash data)",
+      "catatan": "Versi N-1 belum diputuskan pemilik; jangan mengarang pasangan versi."
+    },
+    {
+      "id": "I03",
+      "kelas": "installer-rollback",
+      "konfigurasi": "Rollback aplikasi N -> N-1 setelah upgrade (uninstall N lalu pasang N-1)",
+      "status": "BLOKIR_MESIN",
+      "uji_otomatis": [],
+      "uji_manual": ["U04"],
+      "perintah": [
+        "$p = Start-Process -Wait -PassThru -FilePath '<uninstall-N>.exe' -ArgumentList '/S'; $p.ExitCode",
+        "$p = Start-Process -Wait -PassThru -FilePath '<setup-N-1>.exe' -ArgumentList '/S'; $p.ExitCode"
+      ],
+      "bukti": "vm/I03-rollback-aplikasi/ (exit code, versi terpasang, hash data)",
+      "catatan": "Rollback aplikasi TIDAK boleh menurunkan atau menghapus data pengguna."
+    },
+    {
+      "id": "I04",
+      "kelas": "installer-rollback",
+      "konfigurasi": "Rollback data/asimetri: proyek skema 8 dari N dibuka di N-1 harus ditolak eksplisit, berkas tidak berubah, lalu utuh lagi di N",
+      "status": "BLOKIR_MESIN",
+      "uji_otomatis": [],
+      "uji_manual": ["U03"],
+      "perintah": [
+        "(Get-FileHash -Algorithm SHA256 '<Proyek Uji>.trnext.json').Hash",
+        "& '<instalasi-N-1>\\tr_studio.exe'"
+      ],
+      "bukti": "vm/I04-rollback-data/ (hash sebelum/sesudah, tangkapan pesan penolakan)",
+      "catatan": "Bukti tidak ada penurunan skema diam-diam; aplikasi lama wajib menolak, bukan membuang data."
+    },
+    {
+      "id": "I05",
+      "kelas": "installer-rollback",
+      "konfigurasi": "Uninstall N mempertahankan data aplikasi dan proyek pengguna",
+      "status": "BLOKIR_MESIN",
+      "uji_otomatis": [],
+      "uji_manual": ["U01"],
+      "perintah": [
+        "$p = Start-Process -Wait -PassThru -FilePath '<uninstall-N>.exe' -ArgumentList '/S'; $p.ExitCode",
+        "(Get-FileHash -Algorithm SHA256 \"$env:LOCALAPPDATA\\TitikRancang\\Masters\\INSTALL-SENTINEL.txt\").Hash"
+      ],
+      "bukti": "vm/scenario-uninstall-proof.json + hash sentinel",
+      "catatan": "Direktori program dan shortcut hilang; data dan proyek tetap dengan hash sama."
+    },
+    {
+      "id": "I06",
+      "kelas": "installer-rollback",
+      "konfigurasi": "Upgrade terputus/dibatalkan di tengah jalan: versi lama tetap dapat dijalankan dan data utuh",
+      "status": "BLOKIR_MESIN",
+      "uji_otomatis": [],
+      "uji_manual": ["U04"],
+      "perintah": [
+        "$p = Start-Process -PassThru -FilePath '<setup-N>.exe'; Start-Sleep -Seconds 5; Stop-Process -Id $p.Id -Force",
+        "& '<instalasi-N-1>\\tr_studio.exe'"
+      ],
+      "bukti": "vm/I06-upgrade-terputus/ (exit, status aplikasi, hash data)",
+      "catatan": "Bila instalasi setengah jadi, installer N harus dapat memperbaiki; data tidak boleh hilang."
+    },
+    {
+      "id": "I07",
+      "kelas": "installer-rollback",
+      "konfigurasi": "Akses ditolak/ruang tidak cukup saat upgrade: instalasi lama tidak ditimpa rusak, data utuh",
+      "status": "BLOKIR_MESIN",
+      "uji_otomatis": [],
+      "uji_manual": [],
+      "perintah": [
+        "icacls 'C:\\TR-Installer-Test\\TanpaIzin' /deny \"$env:USERNAME:(OI)(CI)W\"",
+        "$p = Start-Process -Wait -PassThru -FilePath '<setup-N>.exe' -ArgumentList '/S /D=C:\\TR-Installer-Test\\TanpaIzin'; $p.ExitCode",
+        "icacls 'C:\\TR-Installer-Test\\TanpaIzin' /remove:d \"$env:USERNAME\""
+      ],
+      "bukti": "vm/I07-gagal-tulis/ (exit, hash data, aplikasi lama tetap berjalan)",
+      "catatan": "Ruang disk benar-benar kurang disimulasikan pada VM snapshot dengan kuota/VHD kecil."
+    },
+    {
+      "id": "I08",
+      "kelas": "installer-rollback",
+      "konfigurasi": "Paket rusak/versi tidak cocok/hash salah ditolak sebelum menulis",
+      "status": "BLOKIR_MESIN",
+      "uji_otomatis": [],
+      "uji_manual": [],
+      "perintah": [
+        "Copy-Item '<setup-N>.exe' \"$bukti\\setup-rusak.exe\"",
+        "$b = [System.IO.File]::ReadAllBytes(\"$bukti\\setup-rusak.exe\"); $b[$b.Length-100] = $b[$b.Length-100] -bxor 0xFF; [System.IO.File]::WriteAllBytes(\"$bukti\\setup-rusak.exe\", $b)",
+        "$p = Start-Process -Wait -PassThru -FilePath \"$bukti\\setup-rusak.exe\" -ArgumentList '/S'; $p.ExitCode"
+      ],
+      "bukti": "vm/I08-paket-rusak/ (exit non-nol, hash sebelum/sesudah instalasi)",
+      "catatan": "Bandingkan juga dengan SHA256SUMS dari manifest installer; artefak basi ditolak."
+    },
+    {
+      "id": "I09",
+      "kelas": "installer-rollback",
+      "konfigurasi": "Cadangan terverifikasi sebelum migrasi/upgrade; proyek versi baru dipertahankan",
+      "status": "BLOKIR_MESIN",
+      "uji_otomatis": [],
+      "uji_manual": ["U03"],
+      "perintah": [
+        "Copy-Item \"$env:LOCALAPPDATA\\TitikRancang\" \"$bukti\\cadangan-TitikRancang\" -Recurse",
+        "(Get-FileHash -Algorithm SHA256 '<Proyek Uji>.trnext.json').Hash"
+      ],
+      "bukti": "vm/I09-cadangan/ (hash cadangan vs asli, proyek pasca-migrasi)",
+      "catatan": "Pisahkan rollback aplikasi dari rollback data: data baru tidak boleh ditimpa cadangan lama tanpa keputusan pengguna."
+    },
+    {
+      "id": "I10",
+      "kelas": "installer-rollback",
+      "konfigurasi": "Pembersihan VM: uninstall semua versi, kembalikan snapshot, catat ringkasan",
+      "status": "BLOKIR_MESIN",
+      "uji_otomatis": [],
+      "uji_manual": [],
+      "perintah": [
+        "$p = Start-Process -Wait -PassThru -FilePath '<uninstall-N-1>.exe' -ArgumentList '/S'; $p.ExitCode"
+      ],
+      "bukti": "vm/I10-bersih/ (0 entri uninstall, snapshot dipulihkan)",
+      "catatan": "Jangan pernah menjalankan skenario ini di komputer pemilik."
+    }
+  ],
+  "prosedur_manual": [
+    {
+      "id": "U01",
+      "judul": "Instalasi bersih, perbaikan, uninstall pada VM terisolasi",
+      "langkah": [
+        "Siapkan VM Windows bersih dengan snapshot dan akun standar.",
+        "Buat C:\\TR-Installer-Test\\TEST-MACHINE.json berisi {\"isolated\":true,\"ownerApproved\":true,\"snapshot\":true}.",
+        "Setel $env:TR_INSTALLER_TEST_MACHINE='1' lalu jalankan skenario installer yang ada.",
+        "Simpan proof JSON, hash installer, dan hash sentinel/data pengguna."
+      ]
+    },
+    {
+      "id": "U02",
+      "judul": "Save As gagal/crash di desktop; berkas induk tidak berubah",
+      "langkah": [
+        "Pada salinan sintetis terpisah, catat hash berkas proyek induk.",
+        "Batalkan Save As; simulasikan akses ditolak, gagal tulis, dan proses dimatikan.",
+        "Catat hash sesudah; induk wajib sama dan proyek asal tidak tertimpa.",
+        "Uji pemulihan draf/salinan lalu buka ulang hasilnya."
+      ]
+    },
+    {
+      "id": "U03",
+      "judul": "Membuka proyek skema 8 di aplikasi versi lama (N-1)",
+      "langkah": [
+        "Buat proyek dengan data volume di N sehingga tersimpan skema 8; catat hash berkas.",
+        "Buka berkas yang sama dengan N-1: harus ada penolakan eksplisit yang menyebut skema lebih baru.",
+        "Hash berkas wajib tidak berubah dan berkas tidak boleh ditimpa/dibuang.",
+        "Buka kembali dengan N: proyek utuh."
+      ]
+    },
+    {
+      "id": "U04",
+      "judul": "GUI pasca-upgrade/rollback",
+      "langkah": [
+        "Buka aplikasi, proyek fixture, lakukan edit kecil, simpan dan Save As.",
+        "Bandingkan ID, volume, markup, pajak, catatan, dan hash berkas setelah buka ulang.",
+        "Cetak ke PDF dan baca ulang halaman.",
+        "Catat versi biner (FileVersion/ProductVersion) yang benar-benar dijalankan."
+      ]
+    },
+    {
+      "id": "U06",
+      "judul": "Dua tab menulis bersamaan",
+      "langkah": [
+        "Buka dua tab pada data yang sama.",
+        "Ubah di tab A lalu simpan; ubah di tab B berbasis snapshot lama lalu simpan.",
+        "Pastikan tidak ada penimpaan diam-diam: konflik dilaporkan dan salinan darurat dibuat.",
+        "Catat hasil apa adanya; P0-04 masih terbuka."
+      ]
+    }
+  ]
+}

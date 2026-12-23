@@ -1,0 +1,71 @@
+/* Panel AHSP Nasional (agen 3 · RAB-Langsung) — awalan .rnp-, memakai token globals.css. */
+.rnp { overflow: hidden; }
+.rnp-toolbar { display: flex; align-items: center; flex-wrap: wrap; gap: 4px 6px; padding: 4px 6px; border-bottom: 1px solid var(--line2); background: #fafbfc; flex: none; }
+.rnp-toolbar > label { display: inline-flex; align-items: center; gap: 4px; color: var(--muted); min-width: 0; }
+.rnp-toolbar select { height: 22px; max-width: 250px; min-width: 0; }
+.rnp-toolbar .srch { flex: 0 1 240px; }
+.rnp-count { color: var(--muted); font-size: 11px; white-space: nowrap; }
+.rnp-grid { flex: 1; min-height: 0; display: grid; grid-template-columns: minmax(230px, 33%) 1fr; }
+.rnp-col { min-width: 0; min-height: 0; display: flex; flex-direction: column; overflow: hidden; }
+.rnp-col + .rnp-col { border-left: 1px solid var(--line); }
+.rnp-listbody { flex: 1; min-height: 0; overflow: auto; }
+.rnp-row { display: flex; flex-direction: column; gap: 1px; width: 100%; text-align: left; padding: 3px 7px; border-bottom: 1px solid var(--line2); min-width: 0; color: inherit; }
+.rnp-row:hover { background: #f1f5fa; }
+.rnp-row.sel { background: var(--acc2); box-shadow: inset 3px 0 0 var(--acc); }
+.rnp-row .rnp-kode { font-variant-numeric: tabular-nums; color: #3a5a86; font-weight: 600; }
+.rnp-row .rnp-nama { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.rnp-row .rnp-meta { display: flex; gap: 7px; color: var(--muted); font-size: 10.5px; min-width: 0; }
+.rnp-row .rnp-meta span { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.rnp-row .rnp-meta .rnp-bidang { flex: none; max-width: 45%; }
+.rnp-pager { display: flex; align-items: center; gap: 4px; padding: 3px 6px; border-top: 1px solid var(--line2); background: #fafbfc; flex: none; }
+.rnp-pager .grow { flex: 1; }
+.rnp-detail { flex: 1; min-height: 0; overflow: auto; padding: 6px 8px 10px; }
+.rnp-head { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 7px; padding-bottom: 5px; border-bottom: 1px solid var(--line2); margin-bottom: 6px; }
+.rnp-head h3 { font-size: 13px; margin: 0; overflow-wrap: anywhere; }
+.rnp-head .rnp-head-kode { font-variant-numeric: tabular-nums; color: #3a5a86; font-weight: 700; }
+.rnp-chips { display: flex; flex-wrap: wrap; gap: 3px; }
+.rnp-tblwrap { overflow-x: auto; border: 1px solid var(--line2); }
+.rnp-tbl { min-width: 760px; }
+.rnp-tbl td { vertical-align: top; }
+.rnp-tbl .rnp-uraian { min-width: 150px; max-width: 280px; overflow-wrap: anywhere; }
+.rnp-tbl .rnp-sat { white-space: nowrap; color: var(--muted); }
+.rnp-tbl .rnp-hsdcell { min-width: 170px; max-width: 290px; }
+.rnp-tbl .rnp-hsdname { display: block; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.rnp-tbl .rnp-opsi { display: flex; flex-wrap: wrap; gap: 3px; margin-top: 2px; }
+.rnp-tbl .rnp-sub { white-space: nowrap; }
+.rnp-tbl tr.rnp-review td { background: #fffbf0; }
+.rnp-tbl tr.rnp-bad td { background: #fff5f5; }
+.rnp-hsd { border: 1px dashed #b9c6d4; background: #f8fafc; padding: 5px 6px; margin: 3px 0 5px; }
+.rnp-hsd-head { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 6px; margin-bottom: 3px; }
+.rnp-hsd-list { max-height: 180px; overflow: auto; display: flex; flex-direction: column; border: 1px solid var(--line2); background: #fff; }
+.rnp-opt { display: flex; gap: 6px; align-items: baseline; padding: 2px 6px; border-bottom: 1px solid var(--line2); text-align: left; min-width: 0; }
+.rnp-opt:hover { background: var(--acc2); }
+.rnp-opt.on { background: var(--acc2); box-shadow: inset 2px 0 0 var(--acc); }
+.rnp-opt .rnp-opt-id { font-variant-numeric: tabular-nums; color: #3a5a86; flex: none; max-width: 45%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.rnp-opt .rnp-opt-nama { flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.rnp-opt .rnp-opt-sat { flex: none; color: var(--muted); }
+.rnp-add { border-top: 1px solid var(--line); background: #f8fafc; padding: 6px 8px; flex: none; }
+.rnp-addrow { display: flex; flex-wrap: wrap; gap: 6px 8px; align-items: flex-end; }
+.rnp-addrow > label { display: flex; flex-direction: column; gap: 2px; font-size: 11px; color: var(--muted); }
+.rnp-addrow input[type="text"] { width: 110px; height: 22px; border: 1px solid #b7c0cc; background: #fff; padding: 0 5px; }
+.rnp-addrow input[type="text"].bad { border-color: var(--err); background: var(--err-bg); }
+.rnp-total { margin-left: auto; text-align: right; font-variant-numeric: tabular-nums; }
+.rnp-total b { font-size: 13px; }
+.rnp-confirm { margin-top: 5px; }
+.rnp-used { border-top: 1px solid var(--line); background: #fbfcfd; display: flex; flex-direction: column; min-height: 0; max-height: 36%; flex: none; }
+.rnp-used-head { display: flex; align-items: center; flex-wrap: wrap; gap: 5px; padding: 3px 8px; flex: none; }
+.rnp-used-head h4 { margin: 0; font-size: 12px; }
+.rnp-used-body { overflow: auto; min-height: 0; }
+.rnp-used-tbl { min-width: 680px; }
+.rnp-edit { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 6px; padding: 3px 0; }
+.rnp-edit input[type="text"] { width: 110px; height: 22px; border: 1px solid #b7c0cc; background: #fff; padding: 0 5px; }
+.rnp-edit input[type="text"].bad { border-color: var(--err); background: var(--err-bg); }
+.rnp-delta-up { color: var(--err); }
+.rnp-delta-down { color: var(--ok); }
+.rnp-note { font-size: 11px; color: var(--muted); }
+.rnp-empty { padding: 14px 12px; color: var(--muted); display: flex; flex-direction: column; gap: 6px; align-items: flex-start; }
+@container (max-width: 780px) {
+  .rnp-grid { grid-template-columns: 1fr; grid-template-rows: minmax(130px, 32%) 1fr; }
+  .rnp-col + .rnp-col { border-left: 0; border-top: 1px solid var(--line); }
+  .rnp-used { max-height: 42%; }
+}

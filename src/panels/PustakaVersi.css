@@ -1,0 +1,21 @@
+/* A22 · L5 koneksi versi & riwayat katalog. Awalan .pv-, memakai token globals.css. */
+.pv-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 6px; }
+.pv-card { display: flex; flex-direction: column; gap: 2px; padding: 5px 8px; border: 1px solid var(--line2); background: #fff; min-width: 0; }
+.pv-card .pv-k { color: var(--muted); font-size: 11px; text-transform: none; }
+.pv-card .pv-v { font-weight: 600; overflow-wrap: anywhere; }
+.pv-card .pv-s { color: var(--muted); font-size: 11px; overflow-wrap: anywhere; }
+
+.pv-steps { display: flex; flex-direction: column; border-top: 1px solid var(--line2); }
+.pv-step { display: flex; gap: 6px; align-items: flex-start; padding: 4px 8px; border-bottom: 1px solid var(--line2); }
+.pv-step svg { flex: none; margin-top: 1px; }
+.pv-step .main { min-width: 0; }
+.pv-step .t { font-weight: 600; }
+.pv-step .s { color: var(--muted); font-size: 11px; overflow-wrap: anywhere; }
+.pv-step.is-ok svg { color: #2f7d4f; }
+.pv-step.is-fail { background: var(--warn-bg); }
+.pv-step.is-fail svg { color: var(--warn); }
+.pv-step.is-warn svg { color: var(--warn); }
+.pv-step.is-info svg { color: var(--muted); }
+
+.pv-ack { display: inline-flex; gap: 5px; align-items: center; font-size: 11px; }
+.pv-actions { display: flex; gap: 6px; align-items: center; padding: 6px 8px; border-top: 1px solid var(--line2); background: var(--panel2); flex-wrap: wrap; }

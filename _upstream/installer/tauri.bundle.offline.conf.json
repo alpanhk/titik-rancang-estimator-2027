@@ -1,0 +1,22 @@
+{
+  "bundle": {
+    "active": true,
+    "targets": ["nsis"],
+    "publisher": "Titik Rancang",
+    "copyright": "© 2026 Titik Rancang",
+    "category": "Business",
+    "shortDescription": "Estimator RAB, HSD dan jadwal Titik Rancang",
+    "longDescription": "Titik Rancang Estimator untuk menyusun RAB multi-gedung, harga satuan dasar, jadwal dan dokumen laporan. Proyek pengguna disimpan sebagai berkas .trnext.json di lokasi pilihan pengguna.",
+    "icon": ["icons/icon.ico"],
+    "externalBin": ["binaries/tr_estimator"],
+    "windows": {
+      "webviewInstallMode": { "type": "offlineInstaller" },
+      "nsis": {
+        "installMode": "currentUser",
+        "languages": ["English"],
+        "displayLanguageSelector": false,
+        "installerIcon": "icons/icon.ico"
+      }
+    }
+  }
+}

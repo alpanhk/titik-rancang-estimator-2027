@@ -1,0 +1,208 @@
+{
+  "schema": 1,
+  "task": "BENCH0",
+  "recordedAt": "2026-12-19",
+  "rule": "Anggaran ditetapkan SEBELUM pengukuran baseline (Q8). Angka target hanya diambil dari sumber yang sudah ada di repo. Metrik tanpa sumber berlabel BELUM ADA ANGGARAN dan hanya dicatat baseline-nya, bukan dinyatakan lulus.",
+  "sizes": [50, 500, 1000, 10000, 100000],
+  "metrics": [
+    {
+      "id": "switch.p95",
+      "label": "Pindah sheet p95 pada fixture 50 lokasi/500 gedung/1000 RAB/100.000 item",
+      "unit": "ms",
+      "target": 200,
+      "comparison": "<=",
+      "mode": "multi",
+      "source": "app/next/tests/multiO/8-bench-full.test.ts — target ROADMAP: pindah sheet < 200 ms"
+    },
+    {
+      "id": "hsd.edit.p95",
+      "label": "Propagasi HSD p95 untuk edit harga sheet aktif",
+      "unit": "ms",
+      "target": 1000,
+      "comparison": "<=",
+      "mode": "multi",
+      "source": "app/next/tests/multiO/8-bench-full.test.ts — target ROADMAP: pembaruan harga sheet aktif < 1 detik"
+    },
+    {
+      "id": "search100.p95",
+      "label": "Pencarian AHSP 100 kali (katalog AHSP + 2000 sintetis) p95",
+      "unit": "ms",
+      "target": 300,
+      "comparison": "<=",
+      "mode": "micro",
+      "source": "app/next/tests/r2/qa-perf.test.ts QA-P1"
+    },
+    {
+      "id": "paste100.ms",
+      "label": "Pratinjau tempel 100 baris (analyze + subtotal)",
+      "unit": "ms",
+      "target": 2000,
+      "comparison": "<=",
+      "mode": "micro",
+      "source": "app/next/tests/r2/qa-perf.test.ts QA-P2"
+    },
+    {
+      "id": "compute100.ms",
+      "label": "Hitung ulang 100 pekerjaan tanpa cache",
+      "unit": "ms",
+      "target": 2000,
+      "comparison": "<=",
+      "mode": "micro",
+      "source": "app/next/tests/r2/qa-perf.test.ts QA-P3"
+    },
+    {
+      "id": "multi.project.mib",
+      "label": "Ukuran serialisasi proyek Multi-RAB skala penuh",
+      "unit": "MiB",
+      "target": 64,
+      "comparison": "<=",
+      "mode": "multi",
+      "source": "M8_HARD_LIMITS.projectBytes = 64 MiB (src/domain/multiO8.ts)"
+    },
+    {
+      "id": "project.open.100000.ms",
+      "label": "Buka proyek 100.000 item (JSON parse)",
+      "unit": "ms",
+      "target": null,
+      "comparison": null,
+      "mode": "scale",
+      "source": "BELUM ADA ANGGARAN"
+    },
+    {
+      "id": "project.save.100000.ms",
+      "label": "Simpan proyek 100.000 item (JSON serialize)",
+      "unit": "ms",
+      "target": null,
+      "comparison": null,
+      "mode": "scale",
+      "source": "BELUM ADA ANGGARAN"
+    },
+    {
+      "id": "compute.cold.100000.ms",
+      "label": "Hitung ulang dingin 100.000 item p50",
+      "unit": "ms",
+      "target": null,
+      "comparison": null,
+      "mode": "scale",
+      "source": "BELUM ADA ANGGARAN"
+    },
+    {
+      "id": "edit.single.100000.ms",
+      "label": "Edit satu sel (harga) lalu hitung ulang 100.000 item",
+      "unit": "ms",
+      "target": null,
+      "comparison": null,
+      "mode": "scale",
+      "source": "BELUM ADA ANGGARAN"
+    },
+    {
+      "id": "edit.multi.100000.ms",
+      "label": "Edit sepuluh sel (volume) lalu hitung ulang 100.000 item",
+      "unit": "ms",
+      "target": null,
+      "comparison": null,
+      "mode": "scale",
+      "source": "BELUM ADA ANGGARAN"
+    },
+    {
+      "id": "recap.1000.p50",
+      "label": "Rekapitulasi WBS (laporan G4/27) 1000 item p50",
+      "unit": "ms",
+      "target": null,
+      "comparison": null,
+      "mode": "micro",
+      "source": "BELUM ADA ANGGARAN"
+    },
+    {
+      "id": "xlsx.small.ms",
+      "label": "Ekspor XLSX fixture Multi kecil",
+      "unit": "ms",
+      "target": null,
+      "comparison": null,
+      "mode": "export",
+      "source": "BELUM ADA ANGGARAN"
+    },
+    {
+      "id": "pdf.small.ms",
+      "label": "Ekspor PDF fixture Multi kecil",
+      "unit": "ms",
+      "target": null,
+      "comparison": null,
+      "mode": "export",
+      "source": "BELUM ADA ANGGARAN"
+    },
+    {
+      "id": "formula.p95",
+      "label": "Evaluasi rumus (evalFormula) p95",
+      "unit": "ms",
+      "target": null,
+      "comparison": null,
+      "mode": "micro",
+      "source": "BELUM ADA ANGGARAN"
+    },
+    {
+      "id": "table1000.eval.p50",
+      "label": "Evaluasi tabel volume 1.000 baris × 12 kolom p50",
+      "unit": "ms",
+      "target": null,
+      "comparison": null,
+      "mode": "table",
+      "source": "BELUM ADA ANGGARAN"
+    },
+    {
+      "id": "table1000.eval.p95",
+      "label": "Evaluasi tabel volume 1.000 baris × 12 kolom p95",
+      "unit": "ms",
+      "target": null,
+      "comparison": null,
+      "mode": "table",
+      "source": "BELUM ADA ANGGARAN"
+    },
+    {
+      "id": "table1000.ctx.p95",
+      "label": "Konteks rumus satu baris pada tabel 1.000 baris p95",
+      "unit": "ms",
+      "target": null,
+      "comparison": null,
+      "mode": "table",
+      "source": "BELUM ADA ANGGARAN"
+    }
+  ],
+  "unavailable": [
+    {
+      "id": "startup.cold",
+      "label": "Cold startup",
+      "reason": "Butuh peluncuran aplikasi desktop/browser (Tauri/Chromium) dan proses dingin; lingkungan ini Node headless tanpa GUI."
+    },
+    {
+      "id": "startup.warm",
+      "label": "Warm startup",
+      "reason": "Butuh peluncuran ulang aplikasi yang sama; tidak ada runtime UI di lingkungan ini."
+    },
+    {
+      "id": "ui.singleCellEdit",
+      "label": "Latensi UI edit satu sel",
+      "reason": "Butuh renderer/browser; yang diukur hanya biaya domain hitung ulang setelah edit (edit.single.100000.ms)."
+    },
+    {
+      "id": "ui.multiCellEdit",
+      "label": "Latensi UI edit banyak sel",
+      "reason": "Butuh renderer/browser; yang diukur hanya biaya domain hitung ulang setelah edit (edit.multi.100000.ms)."
+    },
+    {
+      "id": "ui.sheetSwitch",
+      "label": "Latensi UI pindah sheet",
+      "reason": "Butuh renderer/browser; yang diukur hanya biaya domain switchSheetRef."
+    },
+    {
+      "id": "native.windows",
+      "label": "Startup, DPI, dialog native, installer Windows",
+      "reason": "Toolchain native Windows/Rust dan sesi GUI tidak tersedia di lingkungan worker ini; lihat STATUS-AUDIT G0-01/P1-08."
+    },
+    {
+      "id": "memory.rss.exact",
+      "label": "Konsumsi memori proses tepat",
+      "reason": "Heap/RSS Node diukur apa adanya tanpa pembatas memori proses yang representatif untuk aplikasi desktop; GC hanya tersedia bila --expose-gc."
+    }
+  ]
+}

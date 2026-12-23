@@ -1,0 +1,182 @@
+{
+  "_meta": {
+    "fixtureId": "P-UJI-N6",
+    "sifat": "Sintetis, fase 0 (desain). Satu berkas: project kanonis + skenario varian per uji. Angka video TIDAK dipakai (brief N6 \u00a74).",
+    "batasResmi": {
+      "distribusi": "Kurva S/histogram/biaya rencana terdistribusi linear dalam aktivitas (brief N6 \u00a71; compute.ts sCurve, integration.ts resourceHistogram/cashFlow planned).",
+      "resourceLeveling": "Belum ada resource leveling otomatis (brief N6 \u00a71, \u00a74) — dinyatakan sebagai batas, bukan fitur."
+    },
+    "keputusanKanonis": {
+      "infoDurasi": 5,
+      "infoMingguLaporan": 4,
+      "overheadProfitPpn": 0,
+      "contractYangDicatatSebelumJalan": 400000,
+      "alasan": "info.durasi=5 agar N6-T03 finish=5 (integration.ts:83 finish=max(info.durasi, EF)); overhead/profit/ppn=0 agar total=totalDirect di semua basis (pola domain.test.ts T03/T06/T07).",
+      "g1TigaPekerjaan": "g1 (langsung Rp100.000) diisi beton 54.000 + bekisting 39.000 + pembesian pasca-BBS 7.000. Harga pembesian diturunkan 7000/406.89 = 17.203666838703334 Rp/kg agar total g1 tepat 100.000 (sintetis, bukan harga pasar).",
+      "schedManual": "sched g1{start0,dur2} g2{start0,dur3} dipertahankan pola domain.test.ts:187,210. criticalPath menurunkan ES g2=2 tanpa menulis balik sched; PV/planned/Timeline/laporan memakai sched manual (lihat kontrak F-03)."
+    },
+    "sumberRumus": [
+      "next/src/domain/integration.ts:5-8 (BBS), 36-50 (kalender), 60-98 (CPM), 118-132 (EVM), 135-162 (opname/termin), 141-154 (cash flow)",
+      "next/src/domain/compute.ts:83 (volume), 240-246 (clamp/reportWeek), 261-316 (resolver progres/aktual), 329-384 (activities/sCurve)",
+      "next/src/adapters/bim.ts:42-67,85-145 (proteksi BBS, planBimSync, applyBbsVolume)",
+      "next/src/domain/volume.ts:7-22 (volRowValue), next/src/domain/bim.ts:70-73,100 (matchEls)"
+    ]
+  },
+  "project": {
+    "id": "P-UJI-N6",
+    "info": {
+      "name": "Proyek Uji N6 (sintetis)",
+      "lokasi": "",
+      "tahun": 2026,
+      "pemilik": "",
+      "sumberHarga": "",
+      "acuan": "",
+      "overhead": 0,
+      "profit": 0,
+      "ppn": 0,
+      "durasi": 5,
+      "minggu": 4,
+      "luas": 0,
+      "lantai": 2
+    },
+    "items": [
+      { "id": "g1", "level": 0, "type": "group", "name": "Aktivitas 1" },
+      {
+        "id": "WI-B1-BETON", "level": 1, "type": "item",
+        "name": "Beton Balok B1 30×50 Lantai 2", "unit": "m³", "price": 60000,
+        "el": { "cat": "Balok", "type": "B1 30×50", "level": "Lantai 2" }, "measure": "beton",
+        "vol": [{ "id": "WI-B1-BETON-v1", "ket": "B1 30×50", "kind": "plt", "n": 1, "p": 6, "l": 0.3, "t": 0.5, "src": "bim" }]
+      },
+      {
+        "id": "WI-B1-BEKISTING", "level": 1, "type": "item",
+        "name": "Bekisting Balok B1 30×50 Lantai 2", "unit": "m²", "price": 5000,
+        "el": { "cat": "Balok", "type": "B1 30×50", "level": "Lantai 2" }, "measure": "bekisting",
+        "vol": [{ "id": "WI-B1-BEKISTING-v1", "ket": "Bekisting balok 3 sisi", "kind": "balok3", "n": 1, "p": 6, "l": 0.3, "t": 0.5 }]
+      },
+      {
+        "id": "WI-B1-BESI", "level": 1, "type": "item",
+        "name": "Pembesian Balok B1 30×50 Lantai 2", "unit": "kg", "price": 17.203666838703334,
+        "el": { "cat": "Balok", "type": "B1 30×50", "level": "Lantai 2" }, "measure": "besi",
+        "vol": [{ "id": "bbs-WI-B1-BESI", "ket": "BBS 1 mark · dihitung dari diameter, panjang, kait, sambungan", "kind": "n", "n": 406.89 }]
+      },
+      { "id": "g2", "level": 0, "type": "group", "name": "Aktivitas 2" },
+      { "id": "i2", "level": 1, "type": "item", "name": "Pekerjaan B (pola domain.test)", "unit": "unit", "qty": 1, "price": 300000 }
+    ],
+    "notes": {},
+    "sched": { "g1": { "start": 0, "dur": 2 }, "g2": { "start": 0, "dur": 3 } },
+    "prog": {},
+    "act": {},
+    "hasModel": true,
+    "bbs": [
+      { "id": "b1", "itemId": "WI-B1-BESI", "mark": "K1", "diameter": 10, "shape": "L", "a": 120, "b": 30, "c": 0, "hook": 15, "lap": 0, "qty": 4 }
+    ],
+    "bim": {
+      "source": "simulated",
+      "revision": 1,
+      "elements": [
+        { "id": 310007, "cat": "Balok", "type": "B1 30×50", "level": "Lantai 2", "mark": "B1-L2-A1", "x": 0, "y": 4.85, "z": 3.5, "dx": 6, "dy": 0.3, "dz": 0.5, "b": 0.3, "h": 0.5, "len": 6 }
+      ]
+    },
+    "schedule": {
+      "calendar": { "startDate": "2026-08-03", "workdays": [1, 2, 3, 4, 5, 6], "holidays": ["2026-08-05"] },
+      "dependencies": [{ "id": "d1", "from": "g1", "to": "g2", "type": "FS", "lag": 0 }]
+    },
+    "commercial": {
+      "retentionPct": 5,
+      "downPaymentPct": 10,
+      "opname": [
+        { "id": "OP-G1-W1", "week": 1, "activityId": "g1", "pct": 50, "note": "" },
+        { "id": "OP-G1-W2", "week": 2, "activityId": "g1", "pct": 100, "note": "" }
+      ],
+      "actualEntries": [
+        { "id": "AC-G1-W0", "week": 0, "activityId": "g1", "category": "Biaya langsung", "amount": 30000, "note": "" },
+        { "id": "AC-G1-W1", "week": 1, "activityId": "g1", "category": "Biaya langsung", "amount": 50000, "note": "" }
+      ],
+      "terms": [
+        { "id": "TRM-UJI-1", "name": "Term 1", "week": 1, "gross": 50000, "retention": 2500, "downPayment": 5000, "previous": 0, "net": 42500 },
+        { "id": "TRM-UJI-2", "name": "Term 2", "week": 2, "gross": 50000, "retention": 2500, "downPayment": 5000, "previous": 50000, "net": 42500 }
+      ],
+      "payments": [
+        { "id": "PM-TRM1", "week": 2, "termId": "TRM-UJI-1", "amount": 42500, "note": "" },
+        { "id": "PM-TRM2", "week": 4, "termId": "TRM-UJI-2", "amount": 42500, "note": "" }
+      ]
+    }
+  },
+  "scenarios": {
+    "T02": {
+      "catatan": "Varian pra-terap: WI-B1-BESI bervolume rasio BIM (src bim) sebelum applyBbsVolume; project kanonis adalah keadaan pasca-terap. Proposal memakai pola revisi tipe bim-sync.test.mjs:35-36 (B1 30x50 -> B1 30x55).",
+      "preApplyVol": [
+        { "id": "WI-B1-BESI-v1", "ket": "B1 30×50 — estimasi rasio BIM (pra-BBS)", "kind": "faktor", "n": 1, "p": 6, "l": 0.3, "t": 0.5, "k": 100, "src": "bim" }
+      ],
+      "proposals": [
+        { "f": { "cat": "Balok", "type": "B1 30×55", "level": "Lantai 2" }, "measure": "beton", "ahsp": "B.02", "unit": "m³" },
+        { "f": { "cat": "Balok", "type": "B1 30×55", "level": "Lantai 2" }, "measure": "besi", "ahsp": "B.03", "unit": "kg" }
+      ]
+    },
+    "T04": {
+      "catatan": "Empat pasangan terisolasi A(dur2,start0)->B(dur3,start0) lag=1 ditambah aktivitas lepas C(dur1,start0) untuk memperlihatkan float; infoDurasi per kasus = EF maksimum kasus itu. 'expected' adalah tabel hitung-tangan dari integration.ts:78,90 (forward) dan :83-94 (finish/backward).",
+      "cases": [
+        {
+          "id": "FS-lag1", "infoDurasi": 6,
+          "activities": [{ "id": "A", "start": 0, "dur": 2 }, { "id": "B", "start": 0, "dur": 3 }, { "id": "C", "start": 0, "dur": 1 }],
+          "dependencies": [{ "id": "dAB", "from": "A", "to": "B", "type": "FS", "lag": 1 }],
+          "expected": { "finish": 6, "errors": 0, "nodes": { "A": { "es": 0, "ef": 2, "ls": 0, "lf": 2, "float": 0 }, "B": { "es": 3, "ef": 6, "ls": 3, "lf": 6, "float": 0 }, "C": { "es": 0, "ef": 1, "ls": 5, "lf": 6, "float": 5 } } }
+        },
+        {
+          "id": "SS-lag1", "infoDurasi": 4,
+          "activities": [{ "id": "A", "start": 0, "dur": 2 }, { "id": "B", "start": 0, "dur": 3 }, { "id": "C", "start": 0, "dur": 1 }],
+          "dependencies": [{ "id": "dAB", "from": "A", "to": "B", "type": "SS", "lag": 1 }],
+          "expected": { "finish": 4, "errors": 0, "nodes": { "A": { "es": 0, "ef": 2, "ls": 0, "lf": 2, "float": 0 }, "B": { "es": 1, "ef": 4, "ls": 1, "lf": 4, "float": 0 }, "C": { "es": 0, "ef": 1, "ls": 3, "lf": 4, "float": 3 } } }
+        },
+        {
+          "id": "FF-lag1", "infoDurasi": 3,
+          "activities": [{ "id": "A", "start": 0, "dur": 2 }, { "id": "B", "start": 0, "dur": 3 }, { "id": "C", "start": 0, "dur": 1 }],
+          "dependencies": [{ "id": "dAB", "from": "A", "to": "B", "type": "FF", "lag": 1 }],
+          "expected": { "finish": 3, "errors": 0, "nodes": { "A": { "es": 0, "ef": 2, "ls": 0, "lf": 2, "float": 0 }, "B": { "es": 0, "ef": 3, "ls": 0, "lf": 3, "float": 0 }, "C": { "es": 0, "ef": 1, "ls": 2, "lf": 3, "float": 2 } } }
+        },
+        {
+          "id": "SF-lag1", "infoDurasi": 3,
+          "activities": [{ "id": "A", "start": 0, "dur": 2 }, { "id": "B", "start": 0, "dur": 3 }, { "id": "C", "start": 0, "dur": 1 }],
+          "dependencies": [{ "id": "dAB", "from": "A", "to": "B", "type": "SF", "lag": 1 }],
+          "expected": { "finish": 3, "errors": 0, "nodes": { "A": { "es": 0, "ef": 2, "ls": 1, "lf": 3, "float": 1 }, "B": { "es": 0, "ef": 3, "ls": 0, "lf": 3, "float": 0 }, "C": { "es": 0, "ef": 1, "ls": 2, "lf": 3, "float": 2 } } }
+        }
+      ],
+      "cycle": {
+        "catatan": "infoDurasi=3 (rentang manual A0-2,B0-3). Harapan brief: tanggal manual dipertahankan. Hasil rumus aktual (dihitung integration.ts:71-94): order sisa [A,B], ES A dari manual B (ps=0,pf=3) dst — lihat kontrak F-04.",
+        "infoDurasi": 3,
+        "activities": [{ "id": "A", "start": 0, "dur": 2 }, { "id": "B", "start": 0, "dur": 3 }],
+        "dependencies": [
+          { "id": "dAB", "from": "A", "to": "B", "type": "FS", "lag": 0 },
+          { "id": "dBA", "from": "B", "to": "A", "type": "FS", "lag": 0 }
+        ]
+      }
+    },
+    "T09": {
+      "polaProgresOpname": {
+        "catatan": "Skala progres-opname.cjs:36-42 (G1 Rp10.000, G2 Rp30.000). Skala fixture diterjemahkan x10 di kontrak.",
+        "totals": { "G1": 10000, "G2": 30000 },
+        "prog": { "G1": 40, "G2": 77 }
+      },
+      "s2Pola": {
+        "catatan": "Pola S2 brief N6-T09: entri 37% @minggu14 terlihat pada EVM minggu14, 88% @17 hanya pada minggu17. reportWeekOf (compute.ts:243-246) tidak membatasi minggu eksplisit ke info.durasi.",
+        "opname": [
+          { "id": "OP-S2-14", "week": 14, "activityId": "g1", "pct": 37, "note": "" },
+          { "id": "OP-S2-17", "week": 17, "activityId": "g1", "pct": 88, "note": "" }
+        ]
+      }
+    },
+    "A02": {
+      "catatan": "Pola generatif untuk lot implementasi: satu grup + 25.000 item harga langsung qty1 price1000 (tanpa AHSP agar total deterministik). Grid tervirtualisasi & waktu = bukti UI/mesin pada patch final (WAIT_EXTERNAL).",
+      "itemGeneratif": { "count": 25000, "qty": 1, "price": 1000, "unit": "unit" }
+    },
+    "A04": {
+      "kasusNegatif": [
+        "skema-info-schema-lebih-baru-dari-yang-dikenal",
+        "json-rusak-tidak-terurai",
+        "id-item-ganda",
+        "siklus-dependensi",
+        "minggu-laporan-dipakai-mundur (reportWeekOf hanya lantai 0)"
+      ]
+    }
+  }
+}

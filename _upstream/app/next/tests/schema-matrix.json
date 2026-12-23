@@ -1,0 +1,212 @@
+{
+  "note": "P2-01 (schema) - matriks kontrak versi skema yang dipakai bersama tes TypeScript (app/next/tests/schema-matrix.test.ts) dan tes Rust (app/studio/src-tauri/src/n2storage.rs::matriks_kontrak_skema_sama_dengan_ts). Satu kasus = satu payload amplop dengan hasil yang wajib disepakati kedua validator. Kasus versi masa depan diuji dinamis memakai MAX_SCHEMA + 1 di masing-masing bahasa.",
+  "maxSchema": 8,
+  "multiSchema": 7,
+  "cases": [
+    {
+      "name": "skema 6 tunggal lama diterima",
+      "payload": { "schema": 6, "project": { "items": [] } },
+      "expect": "accept"
+    },
+    {
+      "name": "skema 6 dengan pekerjaan lama diterima",
+      "payload": {
+        "schema": 6,
+        "project": {
+          "items": [
+            { "id": "i1", "level": 0, "type": "item", "name": "Pekerjaan", "unit": "m3", "qty": 1, "price": 1000 }
+          ]
+        }
+      },
+      "expect": "accept"
+    },
+    {
+      "name": "skema 7 Multi-RAB sah diterima",
+      "payload": {
+        "schema": 7,
+        "project": {
+          "items": [],
+          "multiRab": {
+            "version": 1,
+            "activeId": "R1",
+            "nodes": [{ "id": "R1", "parentId": null, "kind": "rab", "name": "RAB" }],
+            "sheets": {}
+          }
+        }
+      },
+      "expect": "accept"
+    },
+    {
+      "name": "skema 7 tanpa multiRab ditolak",
+      "payload": { "schema": 7, "project": { "items": [] } },
+      "expect": "reject"
+    },
+    {
+      "name": "skema 8 tunggal dengan tabel volume diterima",
+      "payload": {
+        "schema": 8,
+        "project": {
+          "items": [
+            {
+              "id": "i1",
+              "level": 0,
+              "type": "item",
+              "name": "Dinding",
+              "unit": "m2",
+              "qty": 1,
+              "price": 1000,
+              "volTables": [
+                {
+                  "id": "VT-1",
+                  "name": "Tabel VT-1",
+                  "schema": 1,
+                  "columns": [
+                    { "id": "VT-1-C-P", "name": "Panjang", "type": "number", "unit": "m", "dec": 2 },
+                    { "id": "VT-1-C-ISI", "name": "Isi", "type": "formula", "role": "output" }
+                  ],
+                  "rows": [
+                    { "id": "VT-1-R1", "cells": { "VT-1-C-P": { "raw": "2,5", "value": 2.5 }, "VT-1-C-ISI": { "raw": "=2,5*2", "value": 5 } } }
+                  ],
+                  "outputColumnId": "VT-1-C-ISI"
+                }
+              ],
+              "activeVolTableId": "VT-1"
+            }
+          ]
+        }
+      },
+      "expect": "accept"
+    },
+    {
+      "name": "skema 8 Multi-RAB dengan tabel volume diterima",
+      "payload": {
+        "schema": 8,
+        "project": {
+          "items": [],
+          "multiRab": {
+            "version": 1,
+            "activeId": "R1",
+            "nodes": [
+              { "id": "R1", "parentId": null, "kind": "rab", "name": "RAB" },
+              { "id": "R2", "parentId": null, "kind": "rab", "name": "MEP" }
+            ],
+            "sheets": {
+              "R2": {
+                "info": { "name": "MEP" },
+                "items": [
+                  {
+                    "id": "b1",
+                    "level": 0,
+                    "type": "item",
+                    "name": "Kabel",
+                    "unit": "m",
+                    "qty": 2,
+                    "price": 500,
+                    "volTables": [
+                      {
+                        "id": "VT-M",
+                        "name": "Tabel VT-M",
+                        "schema": 1,
+                        "columns": [{ "id": "VT-M-C-1", "name": "Panjang", "type": "number", "unit": "m" }],
+                        "rows": [{ "id": "VT-M-R1", "cells": { "VT-M-C-1": { "raw": "4", "value": 4 } } }]
+                      }
+                    ]
+                  }
+                ]
+              }
+            }
+          }
+        }
+      },
+      "expect": "accept"
+    },
+    {
+      "name": "skema tidak sah (teks) ditolak",
+      "payload": { "schema": "8", "project": { "items": [] } },
+      "expect": "reject"
+    },
+    {
+      "name": "skema tidak sah (boolean) ditolak",
+      "payload": { "schema": true, "project": { "items": [] } },
+      "expect": "reject"
+    },
+    {
+      "name": "skema tidak sah (negatif) ditolak",
+      "payload": { "schema": -1, "project": { "items": [] } },
+      "expect": "reject"
+    },
+    {
+      "name": "skema tidak sah (pecahan) ditolak",
+      "payload": { "schema": 7.5, "project": { "items": [] } },
+      "expect": "reject"
+    },
+    {
+      "name": "multiRab pada skema lama ditolak",
+      "payload": {
+        "schema": 6,
+        "project": { "items": [], "multiRab": { "version": 1, "activeId": "A", "nodes": [], "sheets": {} } }
+      },
+      "expect": "reject"
+    },
+    {
+      "name": "multiRab bukan objek ditolak",
+      "payload": { "schema": 8, "project": { "items": [], "multiRab": "bukan" } },
+      "expect": "reject"
+    },
+    {
+      "name": "isi tidak lengkap: items tidak ada ditolak",
+      "payload": { "schema": 8, "project": {} },
+      "expect": "reject"
+    },
+    {
+      "name": "isi tidak lengkap: multiRab tanpa sheets ditolak",
+      "payload": {
+        "schema": 8,
+        "project": { "items": [], "multiRab": { "version": 1, "activeId": "R1", "nodes": [] } }
+      },
+      "expect": "reject"
+    },
+    {
+      "name": "isi tidak lengkap: sheet aktif disimpan ganda ditolak",
+      "payload": {
+        "schema": 8,
+        "project": {
+          "items": [],
+          "multiRab": {
+            "version": 1,
+            "activeId": "R1",
+            "nodes": [{ "id": "R1", "parentId": null, "kind": "rab", "name": "RAB" }],
+            "sheets": { "R1": { "info": {}, "items": [] } }
+          }
+        }
+      },
+      "expect": "reject"
+    },
+    {
+      "name": "multiRab activeId kosong ditolak",
+      "payload": {
+        "schema": 7,
+        "project": {
+          "items": [],
+          "multiRab": { "version": 1, "activeId": "", "nodes": [{ "id": "R1", "parentId": null, "kind": "rab", "name": "RAB" }], "sheets": {} }
+        }
+      },
+      "expect": "reject"
+    },
+    {
+      "name": "konten rusak: JSON terpotong ditolak",
+      "raw": "{\"schema\":8,\"project\":{\"items\":[",
+      "expect": "reject"
+    },
+    {
+      "name": "tanpa nomor skema (warisan) diterima",
+      "payload": { "project": { "items": [] } },
+      "expect": "accept"
+    },
+    {
+      "name": "schema null jatuh ke schemaVersion 6 diterima",
+      "payload": { "schema": null, "schemaVersion": 6, "project": { "items": [] } },
+      "expect": "accept"
+    }
+  ]
+}

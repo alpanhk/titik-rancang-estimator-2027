@@ -1,0 +1,11 @@
+[package]
+name = "window-plan-harness"
+version = "0.1.0"
+edition = "2021"
+publish = false
+
+# Crate terpisah: tidak menjadi anggota workspace aplikasi dan tidak menyentuh kode produk.
+[workspace]
+
+[lib]
+path = "src/lib.rs"

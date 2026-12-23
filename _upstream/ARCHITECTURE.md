@@ -1,0 +1,3 @@
+# Peta modul singkat
+
+`app/next`: Next.js, komponen React dan bundel offline (esbuild). `state/project.ts` mengelola sesi/riwayat/migrasi, `core/store.ts` persistensi browser, `domain/compute.ts` RAB. Worksheet → `volumeP2` → `volumeA12`/`volumeP3`; referensi entitas → `volumeP4`; normalisasi → `volumeP1`; audit → `volumeP9`; ekspor → `volumeP7/P8`. `formulaColumnOrder` memisahkan alamat A1 dari posisi visual; null mempertahankan slot terhapus. Payload tanpa medan memakai urutan lama. `multiO` pohon dan sheet, `multiO7` jadwal agregat, `scheduleCoverage` inventaris. `app/studio/src-tauri` shell, `next_compute/next_xlsx/next_migrate_copy` komponen Rust. `app/Cargo.toml` aplikasi Rust terpisah; tidak identik dengan shell Studio.

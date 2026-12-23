@@ -1,0 +1,7 @@
+{
+  "$schema": "../gen/schemas/desktop-schema.json",
+  "identifier": "o15-window",
+  "description": "Izin minimal jendela O15: hanya mendengar dan membatalkan event O15 pada jendela utama dan jendela anak o15-*; tanpa jaringan, tanpa perintah jendela bebas dari frontend.",
+  "windows": ["main", "o15-*"],
+  "permissions": ["core:event:allow-listen", "core:event:allow-unlisten"]
+}
